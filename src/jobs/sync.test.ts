@@ -7,6 +7,18 @@ import { JOB_SOURCES } from "@/jobs/sources";
 import type { SourceDefinition } from "@/jobs/types";
 
 const fixtures: Record<string, string> = {
+  applyguy_intern: `
+| Company | Role | Location | Season | Posted | Actions |
+|---|---|---|---|---|---|
+| A | Software Developer Intern \\| Summer | NYC | Summer | 0d | [![View original listing](logo.svg)](https://example.org/intern) |`,
+  applyguy_grad: `
+| Company | Role | Location | Posted | Actions |
+|---|---|---|---|---|
+| B | Software Engineer | NYC | 1d | [![Apply](logo.svg)](https://applyguy.ai/jobs) [![View original listing](logo.svg)](https://example.org/job) |`,
+  jobbie_bot_intern: `
+| Company | Role | Location | Posted | Link |
+|---|---|---|---|---|
+| A | Software Developer Intern | NYC | 2026-03-09 | [Job listing](https://example.org/intern) |`,
   simplify_summer_2026: `
 <table>
 <tbody>
@@ -58,18 +70,19 @@ describe("syncJobs", () => {
         fetchSource: fixtureFetch,
       });
 
-      expect(result.meta.activeJobCount).toBe(4);
-      expect(result.meta.todayJobCount).toBe(4);
+      expect(result.meta.activeJobCount).toBe(6);
+      expect(result.meta.todayJobCount).toBe(5);
 
       const jobs = JSON.parse(await readFile(path.join(outputDir, "jobs.json"), "utf8"));
       const index = JSON.parse(await readFile(path.join(outputDir, "jobs-index.json"), "utf8"));
       const today = JSON.parse(await readFile(path.join(outputDir, "jobs-today.json"), "utf8"));
       const meta = JSON.parse(await readFile(path.join(outputDir, "jobs-meta.json"), "utf8"));
 
-      expect(jobs.jobs).toHaveLength(4);
-      expect(index.jobs).toHaveLength(4);
+      expect(jobs.jobs).toHaveLength(6);
+      expect(index.jobs).toHaveLength(6);
+      expect(index.jobs).toContainEqual(expect.objectContaining({ applicationUrl: "https://example.org/job", postedDate: "2026-03-08" }));
       expect(index.pageSize).toBe(50);
-      expect(today.jobs).toHaveLength(4);
+      expect(today.jobs).toHaveLength(5);
       expect(meta.sourceCounts).toMatchObject(
         Object.fromEntries(JOB_SOURCES.map((source) => [source.id, 1])),
       );
@@ -91,14 +104,14 @@ describe("syncJobs", () => {
           now: new Date("2026-03-09T15:00:00Z"),
           timezone: "America/Chicago",
           fetchSource: async (source) => {
-            if (source.id === "jobright_new_grad_2026" || source.id === "vansh_new_grad_2026") {
+            if (source.sourceType === "applyguy" || source.sourceType === "jobbie_bot" || source.id === "jobright_new_grad_2026" || source.id === "vansh_new_grad_2026") {
               throw new Error("boom");
             }
 
             return fixtureFetch(source);
           },
         }),
-      ).rejects.toThrow("only 3 of 5 sources succeeded");
+      ).rejects.toThrow("only 3 of 8 sources succeeded");
     } finally {
       await rm(outputDir, { recursive: true, force: true });
     }

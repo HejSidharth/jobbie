@@ -37,6 +37,10 @@ function inheritCompany(rows: ParsedJobRow[]): InheritedRow[] {
 }
 
 function derivePostedDate(row: InheritedRow, runDate: ReturnType<typeof getZonedPlainDate>) {
+  if (/^\d{4}-\d{2}-\d{2}$/.test(row.sourcePostedText)) {
+    const [year, month, day] = row.sourcePostedText.split("-").map(Number);
+    return { year, month, day };
+  }
   if (/^\d+d$/i.test(row.sourcePostedText)) {
     return parseAgeToPlainDate(row.sourcePostedText, runDate);
   }
@@ -93,6 +97,7 @@ export function buildCanonicalJobs({ rows, existingJobs, now, timezone }: BuildJ
     const previous = merged.get(fingerprint) ?? existingById.get(id);
     const nextSource = { sourceId: row.sourceId, sourcePostedText: row.sourcePostedText };
 
+    const posted = previous && previous.postedDate < postedDateIso ? previous.postedDate : postedDateIso;
     const candidate: CanonicalJob = {
       id,
       category: row.category,
@@ -100,8 +105,8 @@ export function buildCanonicalJobs({ rows, existingJobs, now, timezone }: BuildJ
       role: row.role,
       location: row.location,
       applicationUrl: normalizeUrl(row.applicationUrl),
-      postedDate: previous ? (previous.postedDate < postedDateIso ? previous.postedDate : postedDateIso) : postedDateIso,
-      isPostedToday: postedDateIso === todayIso,
+      postedDate: posted,
+      isPostedToday: posted === todayIso,
       firstSeenAt: previous?.firstSeenAt ?? generatedAt,
       lastSeenAt: generatedAt,
       sources: mergeSourceEntries([...(previous?.sources ?? []), nextSource]),

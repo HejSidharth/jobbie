@@ -14,7 +14,7 @@ export type SyncJobsOptions = {
 };
 
 async function defaultFetchSource(source: SourceDefinition): Promise<string> {
-  const response = await fetch(source.rawReadmeUrl);
+  const response = await fetch(source.rawReadmeUrl, { signal: AbortSignal.timeout(30000) });
   if (!response.ok) {
     throw new Error(`Failed to fetch ${source.id}: ${response.status} ${response.statusText}`);
   }

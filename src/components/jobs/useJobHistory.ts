@@ -26,7 +26,6 @@ export function useJobHistory() {
   const list = useRef<HTMLDivElement>(null);
   const markAsViewed = useCallback((id: string) => {
     setHistory(prev => prev.includes(id) ? prev : [...prev, id]);
-    setHidden(prev => new Set(prev).add(id));
   }, [setHistory]);
 
   const observe = useCallback(() => {
@@ -39,7 +38,7 @@ export function useJobHistory() {
       timers.set(row, window.setTimeout(() => {
         const id = row.getAttribute("data-job-id");
         if (id && !document.hidden) {
-          setHistory(prev => prev.includes(id) ? prev : [...prev, id]);
+          markAsViewed(id);
           observer.unobserve(row);
           visible.delete(row);
         }
@@ -51,7 +50,7 @@ export function useJobHistory() {
         else visible.delete(entry.target);
         schedule(entry.target);
       }
-    }, { threshold: 0.6, rootMargin: "-56px 0px 0px" });
+    }, { threshold: 0.6, rootMargin: "0px" });
     list.current.querySelectorAll("[data-job-id]").forEach(row => observer.observe(row));
     const onVisibilityChange = () => visible.forEach(schedule);
     document.addEventListener("visibilitychange", onVisibilityChange);
@@ -60,12 +59,16 @@ export function useJobHistory() {
       timers.forEach(timer => window.clearTimeout(timer));
       document.removeEventListener("visibilitychange", onVisibilityChange);
     };
-  }, [setHistory]);
+  }, [markAsViewed]);
 
-  function resetHistory() {
-    if (!window.confirm("Clear seen history for all companies and categories? Saved and applied jobs will be kept.")) return;
-    setHidden(new Set());
-    setHistory([]);
+  function restore(id: string) {
+    setHistory(prev => prev.filter(item => item !== id));
+    setHidden(prev => {
+      const next = new Set(prev);
+      next.delete(id);
+      return next;
+    });
   }
-  return { list, observe, hidden, history, markAsViewed, resetHistory };
+
+  return { list, observe, hidden, history, markAsViewed, restore, refresh: () => setHidden(new Set(history)) };
 }

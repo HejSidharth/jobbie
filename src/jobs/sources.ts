@@ -43,4 +43,28 @@ export const JOB_SOURCES: SourceDefinition[] = [
     rawReadmeUrl: "https://raw.githubusercontent.com/jobright-ai/2026-Software-Engineer-New-Grad/master/README.md",
     sourceType: "jobright_markdown_table",
   },
+  {
+    id: "applyguy_intern",
+    label: "ApplyGuy 2027 Internships",
+    category: "intern",
+    branch: "main",
+    rawReadmeUrl: "https://raw.githubusercontent.com/ApplyGuy/2027-Internships/main/README.md",
+    sourceType: "applyguy",
+  },
+  {
+    id: "applyguy_grad",
+    label: "ApplyGuy 2027 New Grad Jobs",
+    category: "new_grad",
+    branch: "main",
+    rawReadmeUrl: "https://raw.githubusercontent.com/ApplyGuy/2027-New-Grad-Jobs/main/README.md",
+    sourceType: "applyguy",
+  },
+  {
+    id: "jobbie_bot_intern",
+    label: "Jobbie Bot Summer 2027 Internships",
+    category: "intern",
+    branch: "main",
+    rawReadmeUrl: "https://raw.githubusercontent.com/jobbie-bot/Summer-2027-Tech-Internships/main/README.md",
+    sourceType: "jobbie_bot",
+  },
 ];
