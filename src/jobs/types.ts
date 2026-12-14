@@ -1,6 +1,8 @@
 export type JobCategory = "intern" | "new_grad";
 
-export type SourceType = "simplify_html_table" | "markdown_table" | "jobright_markdown_table";
+export type Focus = JobCategory | "both";
+
+export type SourceType = "simplify_html_table" | "markdown_table" | "jobright_markdown_table" | "applyguy" | "jobbie_bot";
 
 export type SourceDefinition = {
   id: string;
