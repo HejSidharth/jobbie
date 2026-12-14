@@ -1,4 +1,4 @@
-import { fireEvent, render, screen, waitFor } from "@testing-library/react";
+import { act, fireEvent, render, screen, waitFor } from "@testing-library/react";
 
 import { JobsExplorer } from "@/components/jobs/JobsExplorer";
 
@@ -58,7 +58,71 @@ describe("JobsExplorer", () => {
   });
 
   afterEach(() => {
+    vi.useRealTimers();
     vi.unstubAllGlobals();
+  });
+
+  it("remembers company choices and combines them with category and date", async () => {
+    const view = render(<JobsExplorer />);
+    await screen.findByText("Frontend Engineer Intern");
+    fireEvent.click(screen.getByRole("button", { name: "All companies" }));
+    fireEvent.change(screen.getByLabelText("Find companies"), { target: { value: "bet" } });
+    expect(screen.queryByRole("checkbox", { name: "Acme" })).toBeNull();
+    fireEvent.click(screen.getByRole("checkbox", { name: "Beta" }));
+    fireEvent.click(screen.getByText("Done"));
+    view.unmount();
+    render(<JobsExplorer />);
+    await screen.findByText("No matching jobs in Internships.");
+    fireEvent.click(screen.getByRole("button", { name: "New Grad" }));
+    expect(screen.getByText("Software Engineer")).toBeVisible();
+    fireEvent.click(screen.getByLabelText("Posted today"));
+    expect(screen.queryByText("Software Engineer")).toBeNull();
+    fireEvent.click(screen.getByText("Clear filters"));
+    expect(screen.getByText("Software Engineer")).toBeVisible();
+  });
+
+  it("ignores quick scrolls and hides a read job only after returning", async () => {
+    let report!: (entries: Partial<IntersectionObserverEntry>[]) => void;
+    vi.stubGlobal("IntersectionObserver", class {
+      constructor(callback: typeof report) { report = callback; }
+      observe() {}
+      unobserve() {}
+      disconnect() {}
+    });
+    const view = render(<JobsExplorer />);
+    const role = await screen.findByText("Frontend Engineer Intern");
+    const target = role.closest("[data-job-id]")!;
+    vi.useFakeTimers();
+    report([{ target, intersectionRatio: 1 }]);
+    act(() => vi.advanceTimersByTime(500));
+    report([{ target, intersectionRatio: 0 }]);
+    act(() => vi.advanceTimersByTime(1000));
+    expect(localStorage.getItem("jobbie-viewed-jobs")).toBe("[]");
+    report([{ target, intersectionRatio: 1 }]);
+    act(() => vi.advanceTimersByTime(1000));
+    expect(localStorage.getItem("jobbie-viewed-jobs")).toBe('["job-1"]');
+    expect(role).toBeInTheDocument();
+    vi.useRealTimers();
+    view.unmount();
+    render(<JobsExplorer />);
+    await screen.findByText("No matching jobs in Internships.");
+    fireEvent.click(screen.getByLabelText("Include seen"));
+    expect(screen.getByText("Frontend Engineer Intern")).toBeInTheDocument();
+  });
+
+  it("keeps saved jobs accessible outside the watchlist and clears history separately", async () => {
+    localStorage.setItem("jobbie-saved-jobs", '["job-1"]');
+    localStorage.setItem("jobbie-viewed-jobs", '["job-1"]');
+    localStorage.setItem("jobbie-companies", '["Beta"]');
+    vi.stubGlobal("confirm", () => true);
+    render(<JobsExplorer />);
+    fireEvent.click(screen.getByRole("button", { name: "Saved" }));
+    await screen.findByText("Frontend Engineer Intern");
+    fireEvent.click(screen.getByRole("button", { name: "Internships" }));
+    fireEvent.click(screen.getByText("Clear seen history"));
+    expect(localStorage.getItem("jobbie-viewed-jobs")).toBe("[]");
+    expect(localStorage.getItem("jobbie-saved-jobs")).toBe('["job-1"]');
+    expect(localStorage.getItem("jobbie-companies")).toBe('["Beta"]');
   });
 
   it("archives a job out of the main list and keeps it in archived storage", async () => {
