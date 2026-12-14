@@ -424,7 +424,7 @@ export function JobsExplorer() {
         </h1>
         <p className="max-w-2xl text-base text-muted-foreground sm:text-lg leading-relaxed">
           {filteredJobs.length.toLocaleString()} matches · {filteredJobs.filter(job => job.isPostedToday).length} posted today
-          {meta && <span className="text-sm"> · Updated {new Date(meta.generatedAt).toLocaleString()}</span>}
+          {meta && <span className="text-sm"> · Updated {formatDate(meta.generatedAt.slice(0, 10))}</span>}
         </p>
       </div>
 

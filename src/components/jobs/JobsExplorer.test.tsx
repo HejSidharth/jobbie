@@ -32,7 +32,7 @@ const jobsPayload = {
 };
 
 const metaPayload = {
-  generatedAt: "2026-03-26T00:00:00.000Z",
+  generatedAt: "2026-03-26T00:00:00-5",
   timezone: "America/Chicago",
   activeJobCount: 2,
   todayJobCount: 1,
@@ -65,6 +65,7 @@ describe("JobsExplorer", () => {
   it("remembers company choices and combines them with category and date", async () => {
     const view = render(<JobsExplorer />);
     await screen.findByText("Frontend Engineer Intern");
+    expect(screen.getByText(/Updated Mar 26, 2026/)).toBeInTheDocument();
     fireEvent.click(screen.getByRole("button", { name: "All companies" }));
     fireEvent.change(screen.getByLabelText("Find companies"), { target: { value: "bet" } });
     expect(screen.queryByRole("checkbox", { name: "Acme" })).toBeNull();
