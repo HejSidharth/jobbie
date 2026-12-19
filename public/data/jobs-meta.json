@@ -1,16 +1,17 @@
 {
-  "generatedAt": "2026-12-19T10:21:56-6",
+  "generatedAt": "2026-12-19T12:30:08-6",
   "timezone": "America/Chicago",
   "sourceCounts": {
     "simplify_summer_2026": 1529,
-    "vansh_summer_2026": 4365,
+    "vansh_summer_2026": 4370,
     "simplify_new_grad_2026": 2596,
     "vansh_new_grad_2026": 2379,
-    "jobright_new_grad_2026": 517
+    "jobright_new_grad_2026": 519
   },
-  "activeJobCount": 8427,
-  "todayJobCount": 65,
+  "activeJobCount": 8432,
+  "todayJobCount": 68,
   "parseWarnings": [
+    "Dropped row 3608869a0596de40edc6c549f51168b89b7d9e0beb4539d2a9e341ec0dfe7b3c from simplify_summer_2026: could not parse posted date \"1mo\".",
     "Dropped row 011f87d6085e939c9e33f1415e3b603401d4226997abd1f9fab8698164d60393 from simplify_summer_2026: could not parse posted date \"1mo\".",
     "Dropped row f52caab187649648a400eb49c2068649e2e6441bfd7c2248c846edd5ffe8a823 from simplify_summer_2026: could not parse posted date \"1mo\".",
     "Dropped row 4fdd47257fcf1de4cbda093b6b28c54670080ceef77383f3d72379597dfe4e52 from simplify_summer_2026: could not parse posted date \"1mo\".",
@@ -2827,6 +2828,7 @@
     "Dropped row 882ed0ccc466aedb03d474110b8b01696a5e0a9d78f11bec7eb01c0fe36d91ee from simplify_new_grad_2026: could not parse posted date \"7mo\".",
     "Dropped row 96770ebb51966da04dd7cdb77a32fac8c44b759058ee8ec3b582bfb02bcb2399 from simplify_new_grad_2026: could not parse posted date \"7mo\".",
     "Dropped row 38454dd95fde86df74644dad2e715a2be242c85a7f24cffc4e124a4386caee54 from simplify_new_grad_2026: could not parse posted date \"7mo\".",
+    "Dropped row 2aada6dd30b0b7286be3135d094c7763a94ac878f2d41779c04ab7f1e2c29c47 from jobright_new_grad_2026: could not parse posted date \"On Site\".",
     "Dropped row 4344ece3de900a4746d9742e80ee83ffdc9614cd53f2d45420296a6155d7d07e from jobright_new_grad_2026: could not parse posted date \"On Site\"."
   ]
 }
