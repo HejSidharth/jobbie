@@ -97,8 +97,10 @@ function parseMarkdownTable(source: SourceDefinition, markdown: string): ParseRe
     const companyIndex = header.indexOf("company");
     const roleIndex = header.includes("role") ? header.indexOf("role") : header.indexOf("job title");
     const locationIndex = header.indexOf("location");
-    const postedIndex = header.indexOf("date posted");
+    const postedIndex = header.indexOf(header.includes("posted") ? "posted" : "date posted");
     const applicationIndex =
+      source.sourceType === "applyguy" ? header.indexOf("actions") :
+      source.sourceType === "jobbie_bot" ? header.indexOf("link") :
       source.sourceType === "jobright_markdown_table" ? roleIndex : header.indexOf("application/link");
 
     if (companyIndex === -1 || roleIndex === -1 || locationIndex === -1 || postedIndex === -1 || applicationIndex === -1) {
@@ -110,13 +112,20 @@ function parseMarkdownTable(source: SourceDefinition, markdown: string): ParseRe
         continue;
       }
 
+      let application = row[applicationIndex] ?? "";
+      if (source.sourceType === "applyguy") {
+        // Prefer the employer URL over the aggregator's application button.
+        const original = application.match(/View original listing[^\n]*?\]\((https?:\/\/[^)]+)\)/i);
+        if (!original) continue;
+        application = original[1];
+      }
       rows.push(
         buildRow(
           source,
           row[companyIndex] ?? "",
           row[roleIndex] ?? "",
           row[locationIndex] ?? "",
-          row[applicationIndex] ?? "",
+          application,
           row[postedIndex] ?? "",
         ),
       );
@@ -130,6 +139,8 @@ export function parseSourceReadme(source: SourceDefinition, markdown: string): P
   switch (source.sourceType) {
     case "simplify_html_table":
       return parseSimplifyHtmlTable(source, markdown);
+    case "applyguy":
+    case "jobbie_bot":
     case "markdown_table":
     case "jobright_markdown_table":
       return parseMarkdownTable(source, markdown);
