@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-25T23:57:00-6",
+  "generatedAt": "2026-12-26T03:17:49-6",
   "timezone": "America/Chicago",
   "sourceCounts": {
-    "simplify_summer_2026": 1608,
+    "simplify_summer_2026": 1606,
     "vansh_summer_2026": 4565,
-    "simplify_new_grad_2026": 2599,
+    "simplify_new_grad_2026": 2598,
     "vansh_new_grad_2026": 2414,
-    "jobright_new_grad_2026": 422
+    "jobright_new_grad_2026": 416
   },
-  "activeJobCount": 8623,
-  "todayJobCount": 217,
+  "activeJobCount": 8615,
+  "todayJobCount": 140,
   "parseWarnings": [
     "Dropped row 0feef41565cdcd736e5805a27e2ab19ac4b2b573475833120c69c33ff04630ce from simplify_summer_2026: could not parse posted date \"1mo\".",
     "Dropped row 8e4f20b93f559fa84a0af63bd4e5c9239d2d9b4829994dfec05493d8c1e03c92 from simplify_summer_2026: could not parse posted date \"1mo\".",
@@ -1408,7 +1408,7 @@
     "Dropped row b75082218a40ff67da2f73cf0268815243a0d0c2b14b9279918c646a1a840614 from simplify_new_grad_2026: could not parse posted date \"4mo\".",
     "Dropped row 90b6c4ac2aebfd007b850ae64c1079fe6fabe3064189ba8f2089bf8ba00eefa3 from simplify_new_grad_2026: could not parse posted date \"4mo\".",
     "Dropped row 54d56c02e5cb5f815dbf86414a884796a82cf1ff122021a8138e3ab914337278 from simplify_new_grad_2026: could not parse posted date \"4mo\".",
-    "Dropped row e51203fd1880e32d1666771b5c835b5eee906f17c18b8ec8921b8dbde4e3d5d0 from simplify_new_grad_2026: could not parse posted date \"4mo\".",
+    "Dropped row c032c7f25b63053c8e2b3ad0d65a077d7fad1b67a8ab9f40357b3a627c045b60 from simplify_new_grad_2026: could not parse posted date \"5mo\".",
     "Dropped row 83ef42ffeff0ef4f1e477cc5203ef84ad871c5429cb99da41dab2a647ac1700b from simplify_new_grad_2026: could not parse posted date \"5mo\".",
     "Dropped row 16aaaea87be6c40f46b6542048a4810dcd47eab54ae1db7e678b43df1dd72b8f from simplify_new_grad_2026: could not parse posted date \"5mo\".",
     "Dropped row 0db373cb500322c5e58f73eb400e7a53949a97ea1e44eaa950bb9399ca40cbdb from simplify_new_grad_2026: could not parse posted date \"5mo\".",
@@ -1476,7 +1476,7 @@
     "Dropped row 33d0ee35ed21b62e1613674bd9e04ddf43cba10aec4411c05229826eb8f90b7a from simplify_new_grad_2026: could not parse posted date \"5mo\".",
     "Dropped row ef738c7ed8ed07eeda973ba536496c7002adb10bf2fb5e233d0df41ec6156a41 from simplify_new_grad_2026: could not parse posted date \"5mo\".",
     "Dropped row 687f033c824f6c07176ca32f93cff231c3b267174e463de4b9cc856ac566b036 from simplify_new_grad_2026: could not parse posted date \"5mo\".",
-    "Dropped row f515e76b29bceb2581aa8f30ed207926d9c8f462cd09be546243904b15dc7ce0 from simplify_new_grad_2026: could not parse posted date \"5mo\".",
+    "Dropped row 05c2749a6fbef7e7c6e07549ea438a3d0426eb2ce336e251137060dabd222e74 from simplify_new_grad_2026: could not parse posted date \"5mo\".",
     "Dropped row 7f79c810225242d8ac9e0df3ca60c3aa05ff68acd1ea6c9b6c32a1c65fe4d07d from simplify_new_grad_2026: could not parse posted date \"5mo\".",
     "Dropped row 002650724a5846d78585302aad84b90c3c8966e44dad829ba306be7cb62540c5 from simplify_new_grad_2026: could not parse posted date \"5mo\".",
     "Dropped row 53535fb3159912dbcc2edc64c352f2f37c634d9701f387c0461cb464f4e68dd1 from simplify_new_grad_2026: could not parse posted date \"5mo\".",
@@ -1588,7 +1588,7 @@
     "Dropped row aa13f783d4dab3b3bc5c3b070bd5d693d97876306a8f7d9188ad6308fc21fae5 from simplify_new_grad_2026: could not parse posted date \"5mo\".",
     "Dropped row 3171a6007ea87ee245841cb63ca31a5eb462d6a20393bbd9eb20bf04877f924c from simplify_new_grad_2026: could not parse posted date \"5mo\".",
     "Dropped row b50a5367c7f60092e745ae48e72ea5fdb29a8fa2d3a1d349260b9ac3757179f9 from simplify_new_grad_2026: could not parse posted date \"5mo\".",
-    "Dropped row a4d268c6bf844e388229fe8716a2c4c9901096285d0317347f804363c9e7b0a8 from simplify_new_grad_2026: could not parse posted date \"5mo\".",
+    "Dropped row 8502e8b947bb922f088b712775dea9c312b6ea27f660fc78de0ae513b0aedb35 from simplify_new_grad_2026: could not parse posted date \"6mo\".",
     "Dropped row d5e8da16120bb342b396299d016d8342332e2f9c43c26c55eb6ca90738209385 from simplify_new_grad_2026: could not parse posted date \"6mo\".",
     "Dropped row 7074673fa21f2c9a107969a80f8b544997e20ea8c7c2bab6d25b12781fc7d963 from simplify_new_grad_2026: could not parse posted date \"6mo\".",
     "Dropped row acf93865fa1d6b619d5b035fe3afb52c3849198cc2e19d7bf9154b281dd2deac from simplify_new_grad_2026: could not parse posted date \"6mo\".",
@@ -1902,7 +1902,6 @@
     "Dropped row 18896d069acb8f275bbc0055313d14f1a5e06d6143fd1adfe4993246aa4da9b4 from simplify_new_grad_2026: could not parse posted date \"7mo\".",
     "Dropped row f56aab7411471c2310c39e3ceb0e2301a9b8711994e1155b044493f7c73435f9 from simplify_new_grad_2026: could not parse posted date \"7mo\".",
     "Dropped row 060939bbb6f551f78b2babd2878be58e2732d0f622e9462c76c3b24de1581d79 from simplify_new_grad_2026: could not parse posted date \"7mo\".",
-    "Dropped row 666589003483597d639c5f9a78e1de9459750463f1821a45030f62fa5bc55803 from simplify_new_grad_2026: could not parse posted date \"7mo\".",
     "Dropped row 7f7098b383641fdc20bad5ab777cf0de2923d9aeaa64680e1e52ab766727742d from simplify_new_grad_2026: could not parse posted date \"1mo\".",
     "Dropped row c9e1113cd04b0d71b224bfba37a0718fc8082abf9ed76d67c6e3de45e53867e4 from simplify_new_grad_2026: could not parse posted date \"1mo\".",
     "Dropped row ef71eff1ae6d2e18c48d328b35740b7b9023835680ad5c2d8d7461ff6bf46128 from simplify_new_grad_2026: could not parse posted date \"1mo\".",
@@ -2008,8 +2007,8 @@
     "Dropped row 24feae23de534df381c65e8936df6d1c0732b8ae47c0f82725eb21d47b627416 from simplify_new_grad_2026: could not parse posted date \"4mo\".",
     "Dropped row 8f30e9b529e5220c9a9a46f8f7f82b84a7252e0e612758709594e020edac1dd2 from simplify_new_grad_2026: could not parse posted date \"4mo\".",
     "Dropped row 550417936abb5eeb5d8cc25f017e22608cc5bdf28c7832c0f164d7133d891683 from simplify_new_grad_2026: could not parse posted date \"4mo\".",
-    "Dropped row 0ef1360e3689b5bf090f6a9cd626c1115f41820a73d49385ebf88a7f7a413806 from simplify_new_grad_2026: could not parse posted date \"4mo\".",
-    "Dropped row a2b50b1a932b46362925803627456ab32ca42adb71d571a709e73ef1557a09ef from simplify_new_grad_2026: could not parse posted date \"4mo\".",
+    "Dropped row a36280af7b6e0d2b41cde67d5862f0efbcd4c784dcdc72daf696c018466cd53b from simplify_new_grad_2026: could not parse posted date \"4mo\".",
+    "Dropped row 5638a156665001a3cfdb292d86d7e47f02252daea9476ddf35493ba5f0715e42 from simplify_new_grad_2026: could not parse posted date \"4mo\".",
     "Dropped row 15b7d78cea15c1b9b75fb375ad031e4af0783988f5326d8d53b58368ed7c3691 from simplify_new_grad_2026: could not parse posted date \"4mo\".",
     "Dropped row 85dee42b805da47a096030503289172a4d1f733c8feb0849d1bcbd3b2ea6b8d6 from simplify_new_grad_2026: could not parse posted date \"4mo\".",
     "Dropped row adf6ba3d24aac17e976416783d46432b18919a464b03f211632c6246c90e33f7 from simplify_new_grad_2026: could not parse posted date \"4mo\".",
@@ -2717,7 +2716,7 @@
     "Dropped row 1dbdb79ff64789047e7001c9d7ad92096f91b747e0b5806ad383b64e1bf5b550 from simplify_new_grad_2026: could not parse posted date \"4mo\".",
     "Dropped row be9f07f2f1fb7d262ad6eb0236b595ae28d877209cf66475875d9cff5a2443df from simplify_new_grad_2026: could not parse posted date \"4mo\".",
     "Dropped row 237194402e4845e1f077c83d351db26bb31727fed9b609a57eadcecafd6ca25a from simplify_new_grad_2026: could not parse posted date \"4mo\".",
-    "Dropped row 579007d869d921282cdf7c06725544b02c5be6c6daaa7f6f6863ef15bc017a9f from simplify_new_grad_2026: could not parse posted date \"4mo\".",
+    "Dropped row d146ae45bc1db793ab1322ef50f48b9d969bfe5507e35b2417a6444bd917be34 from simplify_new_grad_2026: could not parse posted date \"4mo\".",
     "Dropped row 2de2848f08aa73294a6c9da25dd009f2c4b7eacdedfd71953b93b31d6954b370 from simplify_new_grad_2026: could not parse posted date \"4mo\".",
     "Dropped row c5259962fb6966033cb3903e9dccfbc56058479ec6275d309d96800c5026b388 from simplify_new_grad_2026: could not parse posted date \"4mo\".",
     "Dropped row 1dbdb79ff64789047e7001c9d7ad92096f91b747e0b5806ad383b64e1bf5b550 from simplify_new_grad_2026: could not parse posted date \"4mo\".",
@@ -2847,7 +2846,6 @@
     "Dropped row 533b68beb57748a143367fcd379e020e2a4024126ee56cd564bf7462437c004a from simplify_new_grad_2026: could not parse posted date \"7mo\".",
     "Dropped row cfadd75b702358452a7f77bf308659f275dbf1109d9771f0ae8b8b6e1b849d7f from simplify_new_grad_2026: could not parse posted date \"7mo\".",
     "Dropped row e73490507663d23c79ab915665e6726a1418a3121ef67b8961b5215267ef7517 from simplify_new_grad_2026: could not parse posted date \"7mo\".",
-    "Dropped row 0c96b89980f6e97cbc963c9510aa48fa53741b39ccc16ba3f02fbd719d4fb491 from simplify_new_grad_2026: could not parse posted date \"7mo\".",
-    "Dropped row 2aada6dd30b0b7286be3135d094c7763a94ac878f2d41779c04ab7f1e2c29c47 from jobright_new_grad_2026: could not parse posted date \"On Site\"."
+    "Dropped row 0c96b89980f6e97cbc963c9510aa48fa53741b39ccc16ba3f02fbd719d4fb491 from simplify_new_grad_2026: could not parse posted date \"7mo\"."
   ]
 }
