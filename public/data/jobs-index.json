@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-26T21:46:40-6",
+  "generatedAt": "2026-12-27T02:52:10-6",
   "timezone": "America/Chicago",
   "pageSize": 50,
-  "totalJobs": 8840,
+  "totalJobs": 8816,
   "jobs": [
     {
       "id": "job_bed4f7208008",
@@ -12,7 +12,7 @@
       "location": "Sunrise, FL",
       "applicationUrl": "https://go.vansh.nyc/2b4?s=A",
       "postedDate": "2026-12-27",
-      "isPostedToday": false
+      "isPostedToday": true
     },
     {
       "id": "job_0b2421953d6f",
@@ -22,7 +22,7 @@
       "location": "Hanover, MD, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6ad25d2df04335fc70ed5184",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_ed987aeb986b",
@@ -32,7 +32,7 @@
       "location": "Florence, SC, Greenville, SC",
       "applicationUrl": "https://go.vansh.nyc/2b1?s=y",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_7370ddb619d8",
@@ -42,7 +42,7 @@
       "location": "Van Buren Twp, MI",
       "applicationUrl": "https://go.vansh.nyc/2b0?s=y",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_6376fbefb014",
@@ -102,7 +102,7 @@
       "location": "Gloucester, MA, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6adb2a709e3e874dbfb9e9b0",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_b6c9224b6ef5",
@@ -112,7 +112,7 @@
       "location": "St Charles, MO",
       "applicationUrl": "https://go.vansh.nyc/2ai?s=y",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_67aaac95f496",
@@ -262,7 +262,7 @@
       "location": "Canada",
       "applicationUrl": "https://go.vansh.nyc/2al?s=y",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_062efc7e6a96",
@@ -282,7 +282,7 @@
       "location": "Canada",
       "applicationUrl": "https://go.vansh.nyc/2ak?s=y",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_927c6e16910b",
@@ -302,7 +302,7 @@
       "location": "Canada",
       "applicationUrl": "https://go.vansh.nyc/2aj?s=y",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_97b1d2565445",
@@ -325,16 +325,6 @@
       "isPostedToday": true
     },
     {
-      "id": "job_c00e21214426",
-      "category": "new_grad",
-      "company": "CHAOS Industries",
-      "role": "Forward Deployed Engineer - Software",
-      "location": "London, England, United Kingdom",
-      "applicationUrl": "https://jobright.ai/jobs/info/6ada26863a69033df2255fd3",
-      "postedDate": "2026-12-26",
-      "isPostedToday": true
-    },
-    {
       "id": "job_5baf6e4b9517",
       "category": "new_grad",
       "company": "CHAOS Industries",
@@ -342,7 +332,17 @@
       "location": "London, England, United Kingdom",
       "applicationUrl": "https://jobright.ai/jobs/info/6ada26874c3adc437cec9dcb",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
+    },
+    {
+      "id": "job_c00e21214426",
+      "category": "new_grad",
+      "company": "CHAOS Industries",
+      "role": "Forward Deployed Engineer - Software",
+      "location": "London, England, United Kingdom",
+      "applicationUrl": "https://jobright.ai/jobs/info/6ada26863a69033df2255fd3",
+      "postedDate": "2026-12-26",
+      "isPostedToday": false
     },
     {
       "id": "job_fd5db7b5d4f1",
@@ -412,7 +412,7 @@
       "location": "Irving, TX, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6b1308ae593d8542eff53811",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_d8275850aa2d",
@@ -422,7 +422,7 @@
       "location": "San Francisco, CA, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6a54cd028b24713fc151b014",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_3ad3936186a2",
@@ -442,7 +442,7 @@
       "location": "San Francisco, CA",
       "applicationUrl": "https://go.vansh.nyc/2b3?s=A",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_c941f80a34a7",
@@ -455,6 +455,16 @@
       "isPostedToday": true
     },
     {
+      "id": "job_26a5276bed10",
+      "category": "intern",
+      "company": "CrowdStrike",
+      "role": "Threat Intelligence Launch Intern",
+      "location": "Arlington, VA",
+      "applicationUrl": "https://go.vansh.nyc/2b5?s=y",
+      "postedDate": "2026-12-26",
+      "isPostedToday": false
+    },
+    {
       "id": "job_5c683cefd26f",
       "category": "new_grad",
       "company": "Curtiss-Wright Corporation",
@@ -462,7 +472,7 @@
       "location": "Mississauga, Ontario, Canada",
       "applicationUrl": "https://jobright.ai/jobs/info/6aa17abb3272060a8e3eff12",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_13cfa576dcdc",
@@ -482,7 +492,7 @@
       "location": "Colorado, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6b07315a6c5083822fdc799c",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_d38e003428ca",
@@ -492,7 +502,7 @@
       "location": "Brooklyn Park, MN",
       "applicationUrl": "https://go.vansh.nyc/2aD?s=y",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_f1acbe2b4d30",
@@ -502,7 +512,7 @@
       "location": "Cary, NC, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6a83ae892dbaf907b076a246",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_9484b3528073",
@@ -602,7 +612,7 @@
       "location": "Grand Rapids, MI",
       "applicationUrl": "https://go.vansh.nyc/2aZ?s=y",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_6f80d307fc4a",
@@ -612,7 +622,7 @@
       "location": "Douglasville, GA, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6b1329e97a4d7d5d6e91d2d9",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_b5d23424e9a0",
@@ -622,7 +632,7 @@
       "location": "Toronto, ON, Canada",
       "applicationUrl": "https://jobright.ai/jobs/info/6a4653e7c2d11a6a4666db0b",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_561fd4cfd59b",
@@ -632,7 +642,7 @@
       "location": "McLean, VA, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6b13002464a918e3999f73f2",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_f7deffd9e4e1",
@@ -642,7 +652,7 @@
       "location": "Dublin, Ireland",
       "applicationUrl": "https://jobright.ai/jobs/info/6b12ead81d0a5ca530b3ea5a",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_181ac7995f44",
@@ -652,7 +662,7 @@
       "location": "Austin, TX, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6ad8f6a3b0725dc268dd79e0",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_a1b41161743b",
@@ -712,7 +722,7 @@
       "location": "Herndon, VA",
       "applicationUrl": "https://go.vansh.nyc/2am?s=y",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_9610fe2b919c",
@@ -722,7 +732,7 @@
       "location": "St. Louis, MO",
       "applicationUrl": "https://go.vansh.nyc/2aw?s=y",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_e29242cc1a01",
@@ -792,7 +802,7 @@
       "location": "Columbia, MD",
       "applicationUrl": "https://go.vansh.nyc/2aB?s=A",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_4d4f1de903b9",
@@ -812,7 +822,7 @@
       "location": "Annapolis Junction, MD",
       "applicationUrl": "https://go.vansh.nyc/2aA?s=A",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_b70f2b79e691",
@@ -842,7 +852,7 @@
       "location": "Crane, IN",
       "applicationUrl": "https://go.vansh.nyc/2aq?s=y",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_6243026fea95",
@@ -852,7 +862,7 @@
       "location": "Columbia, MD",
       "applicationUrl": "https://go.vansh.nyc/2ar?s=y",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_4c9c6d0f4588",
@@ -862,7 +872,7 @@
       "location": "Baton Rouge, Louisiana, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6b134284593d8542eff55df2",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_fe7916971a88",
@@ -932,7 +942,7 @@
       "location": "Alpharetta, GA",
       "applicationUrl": "https://go.vansh.nyc/2an?s=y",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_7fa47be541db",
@@ -972,7 +982,7 @@
       "location": "Charlottesville, VA, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6af6686079862a378dcf3749",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_fc46c7e76d4c",
@@ -1012,7 +1022,7 @@
       "location": "Fenton, MI",
       "applicationUrl": "https://go.vansh.nyc/2a8?s=y",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_23dbc2e9a083",
@@ -1032,7 +1042,7 @@
       "location": "Lexington, MA",
       "applicationUrl": "https://go.vansh.nyc/2ay?s=A",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_47ab6575fd95",
@@ -1042,7 +1052,7 @@
       "location": "Lexington, MA",
       "applicationUrl": "https://go.vansh.nyc/2ax?s=A",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_cd850ecd1afd",
@@ -1112,7 +1122,7 @@
       "location": "Lexington, MA",
       "applicationUrl": "https://go.vansh.nyc/2ac?s=y",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_274039e43c14",
@@ -1122,7 +1132,7 @@
       "location": "Lexington, MA",
       "applicationUrl": "https://go.vansh.nyc/2af?s=y",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_15cf6460e904",
@@ -1132,7 +1142,7 @@
       "location": "Lexington, MA",
       "applicationUrl": "https://go.vansh.nyc/2ad?s=y",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_3ff226ad91ad",
@@ -1142,7 +1152,7 @@
       "location": "Lexington, MA",
       "applicationUrl": "https://go.vansh.nyc/2ab?s=y",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_9eb02fea0627",
@@ -1152,7 +1162,7 @@
       "location": "Lexington, MA",
       "applicationUrl": "https://go.vansh.nyc/2ae?s=y",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_3d8f30664df9",
@@ -1172,7 +1182,7 @@
       "location": "Lexington, MA",
       "applicationUrl": "https://go.vansh.nyc/2az?s=A",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_654d2f2aaa12",
@@ -1182,7 +1192,7 @@
       "location": "Lexington, MA",
       "applicationUrl": "https://go.vansh.nyc/2aa?s=y",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_08cd9e5ce4f3",
@@ -1352,7 +1362,7 @@
       "location": "Chicago, IL",
       "applicationUrl": "https://go.vansh.nyc/2aP?s=y",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_28b28a78c3bd",
@@ -1382,7 +1392,7 @@
       "location": "San Francisco, CA, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6b1320dc64a918e3999f89c4",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_a4623a546340",
@@ -1402,7 +1412,7 @@
       "location": "White Plains, NY",
       "applicationUrl": "https://go.vansh.nyc/2au?s=y",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_0b05219fab41",
@@ -1422,7 +1432,7 @@
       "location": "White Plains, NY",
       "applicationUrl": "https://go.vansh.nyc/2av?s=y",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_fa9e03a7cc20",
@@ -1442,7 +1452,7 @@
       "location": "El Segundo, CA, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6b136941de6c72603b512263",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_0fc49627c129",
@@ -1452,7 +1462,7 @@
       "location": "Santa Clara, CA, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6b1239dfd9699dd7c0d9286a",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_bf51abd68b42",
@@ -1462,17 +1472,7 @@
       "location": "Denver, CO, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6a427c566faf756060966e30",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
-    },
-    {
-      "id": "job_ba3ecdcc88c2",
-      "category": "new_grad",
-      "company": "Palantir Technologies",
-      "role": "Software Engineer, New Grad - Defense",
-      "location": "Washington, D.C., United States",
-      "applicationUrl": "https://jobright.ai/jobs/info/6a57938ea791c6211befedb5",
-      "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_94f04b0fdce3",
@@ -1482,7 +1482,17 @@
       "location": "New York, NY, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6a427c5aa5e15b1068379168",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
+    },
+    {
+      "id": "job_ba3ecdcc88c2",
+      "category": "new_grad",
+      "company": "Palantir Technologies",
+      "role": "Software Engineer, New Grad - Defense",
+      "location": "Washington, D.C., United States",
+      "applicationUrl": "https://jobright.ai/jobs/info/6a57938ea791c6211befedb5",
+      "postedDate": "2026-12-26",
+      "isPostedToday": false
     },
     {
       "id": "job_9980b7aad404",
@@ -1492,7 +1502,7 @@
       "location": "Washington, D.C., United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6a5528b4268af95237be9ae7",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_b3e0c3c9de42",
@@ -1502,7 +1512,7 @@
       "location": "Seattle, WA, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6a55b6b1ef22935f2e3f5e86",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_bba272b2db56",
@@ -1512,7 +1522,7 @@
       "location": "New York, NY, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6a4298466c326942b4e835ad",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_04592886233e",
@@ -1562,7 +1572,7 @@
       "location": "Nisku, Canada",
       "applicationUrl": "https://go.vansh.nyc/2ap?s=y",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_4f8cf125eda4",
@@ -1582,7 +1592,7 @@
       "location": "West Lafayette, IN",
       "applicationUrl": "https://go.vansh.nyc/2a9?s=y",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_fddc69a994d5",
@@ -1602,7 +1612,7 @@
       "location": "Santa Clara, CA",
       "applicationUrl": "https://jobright.ai/jobs/info/6a2bb5e60ad4053b108ccb52",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_deac7aeeb281",
@@ -1632,7 +1642,7 @@
       "location": "Charlottesville, VA, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6b126c6e16fb26a9adf31031",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_50df79c8dad0",
@@ -1642,7 +1652,7 @@
       "location": "Charlottesville, VA, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6b1263f859467c9f3c09ac8b",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_cb644d9a3425",
@@ -1662,7 +1672,7 @@
       "location": "New York, NY, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6ada6b9803d2da7528914e13",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_0329df301b93",
@@ -1752,7 +1762,7 @@
       "location": "Hawthorne, CA, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6b1c8738f37a0e9d31bf7e74",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_66882232384d",
@@ -1762,7 +1772,7 @@
       "location": "Fremont, CA",
       "applicationUrl": "https://go.vansh.nyc/2a5?s=y",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_0e611baef4e6",
@@ -1792,7 +1802,7 @@
       "location": "Elk Grove Village, IL",
       "applicationUrl": "https://go.vansh.nyc/2a6?s=y",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_c2b6ac577316",
@@ -1832,7 +1842,7 @@
       "location": "Coppell, TX",
       "applicationUrl": "https://go.vansh.nyc/2aK?s=y",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_b3f226aa66c1",
@@ -1852,7 +1862,7 @@
       "location": "Carmel, IN",
       "applicationUrl": "https://go.vansh.nyc/2aI?s=y",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_2c3768947217",
@@ -1862,7 +1872,7 @@
       "location": "Santa Clara, CA",
       "applicationUrl": "https://go.vansh.nyc/2aL?s=y",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_a6f32d5f512f",
@@ -1872,7 +1882,7 @@
       "location": "Santa Clara, CA",
       "applicationUrl": "https://go.vansh.nyc/2aH?s=y",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_6a7d7ed3e9e3",
@@ -1912,7 +1922,7 @@
       "location": "San Francisco, CA, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6af60f38a4a5218a07e82d3d",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_8733a4fddff0",
@@ -1942,7 +1952,7 @@
       "location": "Agoura Hills, CA",
       "applicationUrl": "https://go.vansh.nyc/2aN?s=A",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_f78184318f6e",
@@ -1962,7 +1972,7 @@
       "location": "Houston, TX",
       "applicationUrl": "https://go.vansh.nyc/2ag?s=y",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_69581de74825",
@@ -1972,37 +1982,7 @@
       "location": "Bethesda, MD, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6b1314c727e95e21ac716b0c",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
-    },
-    {
-      "id": "job_aea341f148c2",
-      "category": "new_grad",
-      "company": "Torentify",
-      "role": "Backend Java developer",
-      "location": "Glen Allen, VA, United States",
-      "applicationUrl": "https://jobright.ai/jobs/info/6b2fc037253dbcd7bb022eee",
-      "postedDate": "2026-12-26",
-      "isPostedToday": true
-    },
-    {
-      "id": "job_d1168bd45eaf",
-      "category": "new_grad",
-      "company": "Torentify",
-      "role": "Software Developer (JavaScript, HTML)",
-      "location": "Saint Louis, MO, United States",
-      "applicationUrl": "https://jobright.ai/jobs/info/6b2fcb8aa1c613142a3b377e",
-      "postedDate": "2026-12-26",
-      "isPostedToday": true
-    },
-    {
-      "id": "job_b2eafbde5476",
-      "category": "new_grad",
-      "company": "Twitch",
-      "role": "Software Engineer I - Engagement Growth",
-      "location": "San Francisco, CA, United States",
-      "applicationUrl": "https://jobright.ai/jobs/info/6adf8a569a8c91d5c35866b2",
-      "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_e7807abdddb2",
@@ -2012,7 +1992,17 @@
       "location": "Seattle, WA, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6ad92836950ef68d5184eb4f",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
+    },
+    {
+      "id": "job_b2eafbde5476",
+      "category": "new_grad",
+      "company": "Twitch",
+      "role": "Software Engineer I - Engagement Growth",
+      "location": "San Francisco, CA, United States",
+      "applicationUrl": "https://jobright.ai/jobs/info/6adf8a569a8c91d5c35866b2",
+      "postedDate": "2026-12-26",
+      "isPostedToday": false
     },
     {
       "id": "job_3db6a0324fc2",
@@ -2022,7 +2012,7 @@
       "location": "New York, NY, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6aa06a51a2266b538d2302df",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_ddc79dfe48b6",
@@ -2042,7 +2032,7 @@
       "location": "Austin, TX, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6b13675d77e3753873e1e584",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_c5056bddf73e",
@@ -2102,7 +2092,7 @@
       "location": "Canton, MI",
       "applicationUrl": "https://go.vansh.nyc/2a7?s=y",
       "postedDate": "2026-12-26",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_86d19b879c41",
@@ -2915,12 +2905,12 @@
       "isPostedToday": false
     },
     {
-      "id": "job_19abb372fcac",
+      "id": "job_e83ce4a68f38",
       "category": "new_grad",
       "company": "Gemba Advantage",
       "role": "Software Engineer",
       "location": "Manchester (Hybrid)",
-      "applicationUrl": "https://jobright.ai/jobs/info/6a29b838d3ec8317fe1400c5",
+      "applicationUrl": "https://jobright.ai/jobs/info/6a1d4e113e538a28c2049271",
       "postedDate": "2026-12-25",
       "isPostedToday": false
     },
@@ -3045,22 +3035,22 @@
       "isPostedToday": false
     },
     {
-      "id": "job_6187b3967e7f",
-      "category": "new_grad",
-      "company": "John Deere",
-      "role": "Engineer, Software",
-      "location": "Waterloo, IA, United States",
-      "applicationUrl": "https://jobright.ai/jobs/info/6afd651222d5c881bd1c0b27",
-      "postedDate": "2026-12-25",
-      "isPostedToday": false
-    },
-    {
       "id": "job_8bf85e6c3500",
       "category": "new_grad",
       "company": "John Deere",
       "role": "Engineer, Software",
       "location": "Waterloo, IA, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6ace40b4a0453f9ba62478b2",
+      "postedDate": "2026-12-25",
+      "isPostedToday": false
+    },
+    {
+      "id": "job_6187b3967e7f",
+      "category": "new_grad",
+      "company": "John Deere",
+      "role": "Engineer, Software",
+      "location": "Waterloo, IA, United States",
+      "applicationUrl": "https://jobright.ai/jobs/info/6afd651222d5c881bd1c0b27",
       "postedDate": "2026-12-25",
       "isPostedToday": false
     },
@@ -3225,12 +3215,12 @@
       "isPostedToday": false
     },
     {
-      "id": "job_e0e69b3f7bf9",
+      "id": "job_6adba0dec3e2",
       "category": "new_grad",
       "company": "Lockheed Martin",
       "role": "Software Engineer",
       "location": "Littleton, CO, United States",
-      "applicationUrl": "https://jobright.ai/jobs/info/6b0f764aa4a88ed18814c8c2",
+      "applicationUrl": "https://jobright.ai/jobs/info/6b0f76645f38f8f66eaa1079",
       "postedDate": "2026-12-25",
       "isPostedToday": false
     },
@@ -3562,7 +3552,7 @@
       "location": "Palo Alto, CA, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6a427c50a5e15b1068379165",
       "postedDate": "2026-12-25",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_6ba6b262b77f",
@@ -4405,12 +4395,12 @@
       "isPostedToday": false
     },
     {
-      "id": "job_047de09d6284",
+      "id": "job_0299497a3824",
       "category": "new_grad",
       "company": "General Atomics",
       "role": "Software Developer",
       "location": "Poway, CA, United States",
-      "applicationUrl": "https://jobright.ai/jobs/info/6af49666cd7be4db20d866b7",
+      "applicationUrl": "https://jobright.ai/jobs/info/6b0765d7b624dcc57de79f66",
       "postedDate": "2026-12-24",
       "isPostedToday": false
     },
@@ -4421,16 +4411,6 @@
       "role": "Software Engineer, Systems Research, PhD, Early Career",
       "location": "Sunnyvale, CA",
       "applicationUrl": "https://jobright.ai/jobs/info/6973f7fc206da320f49e014a",
-      "postedDate": "2026-12-24",
-      "isPostedToday": false
-    },
-    {
-      "id": "job_bb8e5f10262c",
-      "category": "new_grad",
-      "company": "Hewlett Packard Enterprise",
-      "role": "Software Engineer I",
-      "location": "Sunnyvale, CA, United States",
-      "applicationUrl": "https://jobright.ai/jobs/info/6b2d94e501d02c0be7f130e0",
       "postedDate": "2026-12-24",
       "isPostedToday": false
     },
@@ -4625,6 +4605,16 @@
       "isPostedToday": false
     },
     {
+      "id": "job_9aa66cadd89f",
+      "category": "new_grad",
+      "company": "SpaceX",
+      "role": "Application Software Engineer",
+      "location": "Palo Alto, CA, United States",
+      "applicationUrl": "https://jobright.ai/jobs/info/6a50f292ae4052672fe9581d",
+      "postedDate": "2026-12-24",
+      "isPostedToday": false
+    },
+    {
       "id": "job_6f784ad921e9",
       "category": "new_grad",
       "company": "SpaceX",
@@ -4641,16 +4631,6 @@
       "role": "Application Software Engineer",
       "location": "Redmond, WA, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6b17552037079c74d55867ae",
-      "postedDate": "2026-12-24",
-      "isPostedToday": false
-    },
-    {
-      "id": "job_9aa66cadd89f",
-      "category": "new_grad",
-      "company": "SpaceX",
-      "role": "Application Software Engineer",
-      "location": "Palo Alto, CA, United States",
-      "applicationUrl": "https://jobright.ai/jobs/info/6a50f292ae4052672fe9581d",
       "postedDate": "2026-12-24",
       "isPostedToday": false
     },
@@ -4845,22 +4825,22 @@
       "isPostedToday": false
     },
     {
-      "id": "job_700e464c2186",
-      "category": "new_grad",
-      "company": "Twitch",
-      "role": "Software Engineer I, Commerce",
-      "location": "San Francisco, CA, United States",
-      "applicationUrl": "https://jobright.ai/jobs/info/6af4b7519144106c56a20d70",
-      "postedDate": "2026-12-24",
-      "isPostedToday": false
-    },
-    {
       "id": "job_a67fc7906b4b",
       "category": "new_grad",
       "company": "Twitch",
       "role": "Software Engineer I, Commerce",
       "location": "Seattle, WA, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6afcf23894232f5ac42d3821",
+      "postedDate": "2026-12-24",
+      "isPostedToday": false
+    },
+    {
+      "id": "job_700e464c2186",
+      "category": "new_grad",
+      "company": "Twitch",
+      "role": "Software Engineer I, Commerce",
+      "location": "San Francisco, CA, United States",
+      "applicationUrl": "https://jobright.ai/jobs/info/6af4b7519144106c56a20d70",
       "postedDate": "2026-12-24",
       "isPostedToday": false
     },
@@ -4915,12 +4895,12 @@
       "isPostedToday": false
     },
     {
-      "id": "job_d61f9602fb64",
+      "id": "job_d0cedd35f6cf",
       "category": "new_grad",
       "company": "Amentum",
       "role": "SW Developer - Junior (Team 09)",
       "location": "Washington, DC, United States",
-      "applicationUrl": "https://jobright.ai/jobs/info/6b2c7029b9c5ea21ace0d83e",
+      "applicationUrl": "https://jobright.ai/jobs/info/6b2c7004b9c5ea21ace0d833",
       "postedDate": "2026-12-23",
       "isPostedToday": false
     },
@@ -5605,12 +5585,12 @@
       "isPostedToday": false
     },
     {
-      "id": "job_90d586bacc21",
+      "id": "job_3efede6778ec",
       "category": "new_grad",
       "company": "Lockheed Martin",
       "role": "Software Engineer - E2",
       "location": "Fort Worth, TX, United States",
-      "applicationUrl": "https://jobright.ai/jobs/info/6abbf7653217d1d13329c30c",
+      "applicationUrl": "https://jobright.ai/jobs/info/6ae0dc6d67c31ab34899ded3",
       "postedDate": "2026-12-23",
       "isPostedToday": false
     },
@@ -5965,12 +5945,12 @@
       "isPostedToday": false
     },
     {
-      "id": "job_df296a38ddef",
+      "id": "job_4ebdbc50f031",
       "category": "new_grad",
       "company": "Sigma",
       "role": "GTM Engineer",
       "location": "San Francisco, CA, United States",
-      "applicationUrl": "https://jobright.ai/jobs/info/6b2c0bcfc59bb841665fae5e",
+      "applicationUrl": "https://jobright.ai/jobs/info/6b2c0badb9c5ea21ace0a82d",
       "postedDate": "2026-12-23",
       "isPostedToday": false
     },
@@ -6745,12 +6725,12 @@
       "isPostedToday": false
     },
     {
-      "id": "job_6ac807608c40",
+      "id": "job_0530179f6a85",
       "category": "new_grad",
       "company": "Boeing",
       "role": "Software Engineer (Associate or Experienced)",
       "location": "Colorado Springs, CO, United States",
-      "applicationUrl": "https://jobright.ai/jobs/info/6b2c048ab9c5ea21ace0a5f9",
+      "applicationUrl": "https://jobright.ai/jobs/info/6b2c0db93e6a59afa76cb10c",
       "postedDate": "2026-12-22",
       "isPostedToday": false
     },
@@ -6765,22 +6745,22 @@
       "isPostedToday": false
     },
     {
-      "id": "job_f8baa3ed34aa",
-      "category": "new_grad",
-      "company": "Boeing",
-      "role": "Software Engineer (Associate or Experienced)",
-      "location": "Colorado Springs, CO, United States",
-      "applicationUrl": "https://jobright.ai/jobs/info/6b2c045c3e6a59afa76cac88",
-      "postedDate": "2026-12-22",
-      "isPostedToday": false
-    },
-    {
       "id": "job_4929967f778b",
       "category": "new_grad",
       "company": "Boeing",
       "role": "Software Engineer (Associate or Experienced)",
       "location": "Colorado Springs, CO, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6b2c0dd0c59bb841665fb06f",
+      "postedDate": "2026-12-22",
+      "isPostedToday": false
+    },
+    {
+      "id": "job_f8baa3ed34aa",
+      "category": "new_grad",
+      "company": "Boeing",
+      "role": "Software Engineer (Associate or Experienced)",
+      "location": "Colorado Springs, CO, United States",
+      "applicationUrl": "https://jobright.ai/jobs/info/6b2c045c3e6a59afa76cac88",
       "postedDate": "2026-12-22",
       "isPostedToday": false
     },
@@ -7101,16 +7081,6 @@
       "role": "Software Engineer 1",
       "location": "Cedar Rapids, IA",
       "applicationUrl": "https://greatamerica.wd12.myworkdayjobs.com/en-US/greatamericacareers/job/Cedar-Rapids-IA/Software-Engineer-I_JR1279-1",
-      "postedDate": "2026-12-22",
-      "isPostedToday": false
-    },
-    {
-      "id": "job_4ad644e26341",
-      "category": "new_grad",
-      "company": "Highmark Health",
-      "role": "Associate Software Engineer",
-      "location": "Pittsburgh, PA, United States",
-      "applicationUrl": "https://jobright.ai/jobs/info/6b2c24188933287d3733829e",
       "postedDate": "2026-12-22",
       "isPostedToday": false
     },
@@ -7735,22 +7705,22 @@
       "isPostedToday": false
     },
     {
-      "id": "job_a3453b45289b",
-      "category": "new_grad",
-      "company": "Shield",
-      "role": "Engineer I, Software Test and Automation - New Grad - 6218",
-      "location": "Arlington, VA, United States",
-      "applicationUrl": "https://jobright.ai/jobs/info/6b2b5ba2fa9450e2fd07f063",
-      "postedDate": "2026-12-22",
-      "isPostedToday": false
-    },
-    {
       "id": "job_fdecaaa8ad40",
       "category": "new_grad",
       "company": "Shield",
       "role": "Engineer I, Software Test and Automation - New Grad - 6218",
       "location": "San Diego, CA, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6b2b5b94154a8943532bbc44",
+      "postedDate": "2026-12-22",
+      "isPostedToday": false
+    },
+    {
+      "id": "job_a3453b45289b",
+      "category": "new_grad",
+      "company": "Shield",
+      "role": "Engineer I, Software Test and Automation - New Grad - 6218",
+      "location": "Arlington, VA, United States",
+      "applicationUrl": "https://jobright.ai/jobs/info/6b2b5ba2fa9450e2fd07f063",
       "postedDate": "2026-12-22",
       "isPostedToday": false
     },
@@ -8205,22 +8175,22 @@
       "isPostedToday": false
     },
     {
-      "id": "job_f47a74b82636",
-      "category": "new_grad",
-      "company": "Amentum",
-      "role": "C/C++ Software Developer",
-      "location": "Dahlgren, VA, United States",
-      "applicationUrl": "https://jobright.ai/jobs/info/6b2949d0b389ac6326acbb64",
-      "postedDate": "2026-12-21",
-      "isPostedToday": false
-    },
-    {
       "id": "job_611f0cab5922",
       "category": "new_grad",
       "company": "Amentum",
       "role": "C/C++ Software Developer",
       "location": "Dahlgren, VA, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6b2949e78adab3bec5614369",
+      "postedDate": "2026-12-21",
+      "isPostedToday": false
+    },
+    {
+      "id": "job_f47a74b82636",
+      "category": "new_grad",
+      "company": "Amentum",
+      "role": "C/C++ Software Developer",
+      "location": "Dahlgren, VA, United States",
+      "applicationUrl": "https://jobright.ai/jobs/info/6b2949d0b389ac6326acbb64",
       "postedDate": "2026-12-21",
       "isPostedToday": false
     },
@@ -8745,6 +8715,16 @@
       "isPostedToday": false
     },
     {
+      "id": "job_3cd14f8e4475",
+      "category": "new_grad",
+      "company": "Gemba Advantage",
+      "role": "Software Engineer",
+      "location": "Manchester (Hybrid)",
+      "applicationUrl": "https://jobright.ai/jobs/info/69ea73c67820c036924ee039",
+      "postedDate": "2026-12-21",
+      "isPostedToday": false
+    },
+    {
       "id": "job_2d4cb767fe97",
       "category": "new_grad",
       "company": "Gemba Advantage",
@@ -8771,16 +8751,6 @@
       "role": "Software Engineer",
       "location": "Manchester, Greater Manchester, United Kingdom",
       "applicationUrl": "https://jobright.ai/jobs/info/6a55cf9cfdf4fa71202b58a3",
-      "postedDate": "2026-12-21",
-      "isPostedToday": false
-    },
-    {
-      "id": "job_3cd14f8e4475",
-      "category": "new_grad",
-      "company": "Gemba Advantage",
-      "role": "Software Engineer",
-      "location": "Manchester (Hybrid)",
-      "applicationUrl": "https://jobright.ai/jobs/info/69ea73c67820c036924ee039",
       "postedDate": "2026-12-21",
       "isPostedToday": false
     },
@@ -9142,7 +9112,7 @@
       "location": "Pocasset, MA, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6af82d344ddfc50167b962c8",
       "postedDate": "2026-12-21",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_c9e203bfa321",
@@ -9162,7 +9132,7 @@
       "location": "Boston, MA, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6b16d9a41b008128d0cd2e9e",
       "postedDate": "2026-12-21",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_8d7b034e7ac7",
@@ -9255,12 +9225,12 @@
       "isPostedToday": false
     },
     {
-      "id": "job_4ac9dbb8605b",
+      "id": "job_3bc4cc002baf",
       "category": "new_grad",
       "company": "Neuralink",
       "role": "Software Engineer, BCI Applications",
-      "location": "South San Francisco, California, United States",
-      "applicationUrl": "https://jobright.ai/jobs/info/6a1538b3128680351d96002d",
+      "location": "Austin, TX, United States",
+      "applicationUrl": "https://jobright.ai/jobs/info/6a52e53a8ef95364ead904ac",
       "postedDate": "2026-12-21",
       "isPostedToday": false
     },
@@ -9275,12 +9245,12 @@
       "isPostedToday": false
     },
     {
-      "id": "job_3bc4cc002baf",
+      "id": "job_4ac9dbb8605b",
       "category": "new_grad",
       "company": "Neuralink",
       "role": "Software Engineer, BCI Applications",
-      "location": "Austin, TX, United States",
-      "applicationUrl": "https://jobright.ai/jobs/info/6a52e53a8ef95364ead904ac",
+      "location": "South San Francisco, California, United States",
+      "applicationUrl": "https://jobright.ai/jobs/info/6a1538b3128680351d96002d",
       "postedDate": "2026-12-21",
       "isPostedToday": false
     },
@@ -10322,7 +10292,7 @@
       "location": "New Albany, OH, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6b29996a8c05d77f41272d0c",
       "postedDate": "2026-12-20",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_e59cfff6acb6",
@@ -10435,16 +10405,6 @@
       "isPostedToday": false
     },
     {
-      "id": "job_5369a556c308",
-      "category": "new_grad",
-      "company": "ByteDance",
-      "role": "Frontend Software Engineer (Multiple Positions)",
-      "location": "Seattle, WA, United States",
-      "applicationUrl": "https://jobright.ai/jobs/info/6b27e9566b78cb638370cccf",
-      "postedDate": "2026-12-20",
-      "isPostedToday": false
-    },
-    {
       "id": "job_e917a63e4a61",
       "category": "new_grad",
       "company": "ByteDance",
@@ -10475,42 +10435,12 @@
       "isPostedToday": false
     },
     {
-      "id": "job_907e19c7d44f",
-      "category": "new_grad",
-      "company": "Chewy",
-      "role": "Software Engineer I, Full Stack, Promotions",
-      "location": "Boston, MA, United States",
-      "applicationUrl": "https://jobright.ai/jobs/info/6aee2925c7498922fe0c90cc",
-      "postedDate": "2026-12-20",
-      "isPostedToday": false
-    },
-    {
       "id": "job_c9d8828f7c05",
       "category": "intern",
       "company": "Cisco",
       "role": "Site Reliability Engineer I Intern",
       "location": "Research Triangle Park, NC",
       "applicationUrl": "https://go.vansh.nyc/27g?s=y",
-      "postedDate": "2026-12-20",
-      "isPostedToday": false
-    },
-    {
-      "id": "job_43bf4aac5d5f",
-      "category": "new_grad",
-      "company": "City of New York",
-      "role": "IT Application Development Research Assistant, Bureau of IT Application and Platform Engineering",
-      "location": "Long Island City, NY, United States",
-      "applicationUrl": "https://jobright.ai/jobs/info/6b27d3df095adb918528c50f",
-      "postedDate": "2026-12-20",
-      "isPostedToday": false
-    },
-    {
-      "id": "job_1a684c6f34fa",
-      "category": "new_grad",
-      "company": "City of New York",
-      "role": "Software Engineer",
-      "location": "New York, NY, United States",
-      "applicationUrl": "https://jobright.ai/jobs/info/6b27d3ccb389ac6326ac7fdb",
       "postedDate": "2026-12-20",
       "isPostedToday": false
     },
@@ -10655,16 +10585,6 @@
       "isPostedToday": false
     },
     {
-      "id": "job_37d63311a5c0",
-      "category": "new_grad",
-      "company": "IBM",
-      "role": "Entry Level Back End Developer 2026",
-      "location": "Poughkeepsie, NY, United States",
-      "applicationUrl": "https://jobright.ai/jobs/info/6a9e29b7a7ba386c5d670e65",
-      "postedDate": "2026-12-20",
-      "isPostedToday": false
-    },
-    {
       "id": "job_19e59b7f3277",
       "category": "intern",
       "company": "Insulet",
@@ -10695,26 +10615,6 @@
       "isPostedToday": false
     },
     {
-      "id": "job_12930c9cc0b7",
-      "category": "new_grad",
-      "company": "Intuit",
-      "role": "Software Engineer 1",
-      "location": "Mountain View, CA, United States",
-      "applicationUrl": "https://jobright.ai/jobs/info/6b1c27248765b02ed79b5f0e",
-      "postedDate": "2026-12-20",
-      "isPostedToday": false
-    },
-    {
-      "id": "job_21add03a9cb7",
-      "category": "new_grad",
-      "company": "Intuit",
-      "role": "Software Engineer 1",
-      "location": "Mountain View, CA, United States",
-      "applicationUrl": "https://jobright.ai/jobs/info/6ad17439e2d41540d4a70d2a",
-      "postedDate": "2026-12-20",
-      "isPostedToday": false
-    },
-    {
       "id": "job_6281661bf9a2",
       "category": "new_grad",
       "company": "J&T",
@@ -10731,16 +10631,6 @@
       "role": "Software Engineer, Ads (Backend)",
       "location": "Cambridge, MA, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6ac7f02bfe8f33a85d4fe20d",
-      "postedDate": "2026-12-20",
-      "isPostedToday": false
-    },
-    {
-      "id": "job_ed26aa32687c",
-      "category": "new_grad",
-      "company": "KLA",
-      "role": "Software Engineer (Metrology Systems)",
-      "location": "Milpitas, CA, United States",
-      "applicationUrl": "https://jobright.ai/jobs/info/6ab58ff29d4843569fe4abc9",
       "postedDate": "2026-12-20",
       "isPostedToday": false
     },
@@ -10995,16 +10885,6 @@
       "isPostedToday": false
     },
     {
-      "id": "job_55247ea30da3",
-      "category": "new_grad",
-      "company": "SAP",
-      "role": "Platform Engineering Specialist",
-      "location": "Vancouver, British Columbia, Canada",
-      "applicationUrl": "https://jobright.ai/jobs/info/6b27e62c6b78cb638370cc18",
-      "postedDate": "2026-12-20",
-      "isPostedToday": false
-    },
-    {
       "id": "job_e4ab47525c84",
       "category": "intern",
       "company": "Sargent & Lundy",
@@ -11215,16 +11095,6 @@
       "isPostedToday": false
     },
     {
-      "id": "job_d92eaa48b0b8",
-      "category": "new_grad",
-      "company": "TikTok",
-      "role": "Backend Software Engineer - Data Lifecycle Management",
-      "location": "San Jose",
-      "applicationUrl": "https://jobright.ai/jobs/info/6b066524780d96a5ccba55af",
-      "postedDate": "2026-12-20",
-      "isPostedToday": false
-    },
-    {
       "id": "job_a7d3ebb5fd6d",
       "category": "new_grad",
       "company": "TikTok",
@@ -11281,16 +11151,6 @@
       "role": "Fullstack Software Engineer Graduate (Global E-commerce) - 2027 Start",
       "location": "Seattle, WA, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6a71a411ee751e0c7934463b",
-      "postedDate": "2026-12-20",
-      "isPostedToday": false
-    },
-    {
-      "id": "job_928112f04237",
-      "category": "new_grad",
-      "company": "TikTok",
-      "role": "Junior Solutions Engineer - Partnerships, Ads",
-      "location": "New York, NY, United States",
-      "applicationUrl": "https://jobright.ai/jobs/info/6a54da3881744f383a313767",
       "postedDate": "2026-12-20",
       "isPostedToday": false
     },
@@ -11401,16 +11261,6 @@
       "role": "Software Engineer/Mobile Engineer Graduate (Ads Core Demonstration) - 2027 Start",
       "location": "San Jose, CA, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6a701a4dcd3bac13d3709858",
-      "postedDate": "2026-12-20",
-      "isPostedToday": false
-    },
-    {
-      "id": "job_45f3dd9d2c36",
-      "category": "new_grad",
-      "company": "Trace3",
-      "role": "Software Integration and Test Engineer (25-366)",
-      "location": "Colorado Springs, CO, United States",
-      "applicationUrl": "https://jobright.ai/jobs/info/6aedee20caf8e660b87d87ab",
       "postedDate": "2026-12-20",
       "isPostedToday": false
     },
@@ -11531,16 +11381,6 @@
       "role": "Electrical Engineer Intern",
       "location": "Westerville, OH",
       "applicationUrl": "https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/Westerville-Ohio/Electrical-Engineering-Intern_JR_1080",
-      "postedDate": "2026-12-19",
-      "isPostedToday": false
-    },
-    {
-      "id": "job_acf6f56894af",
-      "category": "new_grad",
-      "company": "General Dynamics Information Technology",
-      "role": "Software Applications Developer (Palantir)",
-      "location": "Falls Church, VA, United States",
-      "applicationUrl": "https://jobright.ai/jobs/info/6b276bb68adab3bec560fba0",
       "postedDate": "2026-12-19",
       "isPostedToday": false
     },
@@ -12041,16 +11881,6 @@
       "role": "AI Projects Intern",
       "location": "Houston, TX",
       "applicationUrl": "https://go.vansh.nyc/25X?s=y",
-      "postedDate": "2026-12-18",
-      "isPostedToday": false
-    },
-    {
-      "id": "job_64a17ca3240c",
-      "category": "new_grad",
-      "company": "BNY",
-      "role": "Associate, Full-Stack Engineer",
-      "location": "New York, NY, United States",
-      "applicationUrl": "https://jobright.ai/jobs/info/6b253b0d14df4cb6e63c2cc2",
       "postedDate": "2026-12-18",
       "isPostedToday": false
     },
@@ -13045,16 +12875,6 @@
       "isPostedToday": false
     },
     {
-      "id": "job_ced802c16edc",
-      "category": "new_grad",
-      "company": "Astranis Space Technologies",
-      "role": "Mission Applications Associate (Winter 2027)",
-      "location": "San Francisco, CA, United States",
-      "applicationUrl": "https://jobright.ai/jobs/info/6ab57b01634ec6aa7c0cf1c9",
-      "postedDate": "2026-12-17",
-      "isPostedToday": false
-    },
-    {
       "id": "job_72a89b366aa0",
       "category": "intern",
       "company": "Barracuda Networks",
@@ -13685,22 +13505,22 @@
       "isPostedToday": false
     },
     {
-      "id": "job_ae9f8346bacf",
-      "category": "new_grad",
-      "company": "Lockheed Martin",
-      "role": "Software Engineer - E2",
-      "location": "Liverpool, New York, United States",
-      "applicationUrl": "https://jobright.ai/jobs/info/6a91d94dc12c90443efc8873",
-      "postedDate": "2026-12-17",
-      "isPostedToday": false
-    },
-    {
       "id": "job_424fd8842921",
       "category": "new_grad",
       "company": "Lockheed Martin",
       "role": "Software Engineer - E2",
       "location": "Hurlburt Field, FL, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6b1b06864bab701e690cac3c",
+      "postedDate": "2026-12-17",
+      "isPostedToday": false
+    },
+    {
+      "id": "job_ae9f8346bacf",
+      "category": "new_grad",
+      "company": "Lockheed Martin",
+      "role": "Software Engineer - E2",
+      "location": "Liverpool, New York, United States",
+      "applicationUrl": "https://jobright.ai/jobs/info/6a91d94dc12c90443efc8873",
       "postedDate": "2026-12-17",
       "isPostedToday": false
     },
@@ -17952,7 +17772,7 @@
       "location": "United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6b204bd9e8907145b65b61e8",
       "postedDate": "2026-12-14",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_2d90dd606720",
@@ -28515,6 +28335,16 @@
       "isPostedToday": false
     },
     {
+      "id": "job_04e8765545bf",
+      "category": "intern",
+      "company": "Spotlight",
+      "role": "Software Development Intern",
+      "location": "Kansas City, MO",
+      "applicationUrl": "https://go.vansh.nyc/2b6?s=y",
+      "postedDate": "2026-12-02",
+      "isPostedToday": false
+    },
+    {
       "id": "job_1db8b2fe3a0c",
       "category": "intern",
       "company": "Staples",
@@ -31655,26 +31485,6 @@
       "isPostedToday": false
     },
     {
-      "id": "job_ac06f6741509",
-      "category": "intern",
-      "company": "Bank of Montreal",
-      "role": "Data Analyst Intern Co-op",
-      "location": "Toronto, ON, Canada",
-      "applicationUrl": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032930",
-      "postedDate": "2026-11-29",
-      "isPostedToday": false
-    },
-    {
-      "id": "job_ef79b5e00bd0",
-      "category": "intern",
-      "company": "Bank of Montreal",
-      "role": "Data Science Analyst Co-op Intern - Audit AI &amp; Analytics",
-      "location": "Toronto, ON, Canada",
-      "applicationUrl": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--Summer-2027--Co-op-Internship----4-Months_R260032932",
-      "postedDate": "2026-11-29",
-      "isPostedToday": false
-    },
-    {
       "id": "job_44569e0b440b",
       "category": "intern",
       "company": "Bank of Montreal",
@@ -31735,16 +31545,6 @@
       "isPostedToday": false
     },
     {
-      "id": "job_f3f4de2904aa",
-      "category": "intern",
-      "company": "Bank of Montreal",
-      "role": "Regulatory Data Analyst Co-op Intern",
-      "location": "Chicago, IL",
-      "applicationUrl": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Chicago-IL-USA/Regulatory-Data-Analyst---Summer-2027--Co-op-Internship----10-Weeks_R260032860",
-      "postedDate": "2026-11-29",
-      "isPostedToday": false
-    },
-    {
       "id": "job_cc2e73ae7c7f",
       "category": "intern",
       "company": "Bank of Montreal",
@@ -31771,16 +31571,6 @@
       "role": "Software Developer Co-op Intern",
       "location": "Toronto, ON, Canada",
       "applicationUrl": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031597",
-      "postedDate": "2026-11-29",
-      "isPostedToday": false
-    },
-    {
-      "id": "job_e25713410112",
-      "category": "intern",
-      "company": "Bank of Montreal",
-      "role": "Valuation Product Controls Analyst Co-op Intern",
-      "location": "Toronto, ON, Canada",
-      "applicationUrl": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Valuation-Product-Controls-Analyst--Summer-2027--Co-op-Internship----8-Months_R260032874",
       "postedDate": "2026-11-29",
       "isPostedToday": false
     },
@@ -32351,36 +32141,6 @@
       "role": "Software Engineer Intern",
       "location": "5 locations Seattle, WA, SF, LA, NYC, Mountain View, CA",
       "applicationUrl": "https://job-boards.greenhouse.io/cssmerge/jobs/8963704002",
-      "postedDate": "2026-11-26",
-      "isPostedToday": false
-    },
-    {
-      "id": "job_6cbcfd6c09e4",
-      "category": "intern",
-      "company": "Bank of Montreal",
-      "role": "Agile Center of Excellence Co-op Intern - 4 Months",
-      "location": "Toronto, ON, Canada",
-      "applicationUrl": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Agile-Center-of-Excellence--Summer-2027--Co-op-Internship----4-Months_R260031148-3",
-      "postedDate": "2026-11-26",
-      "isPostedToday": false
-    },
-    {
-      "id": "job_1e1215102498",
-      "category": "intern",
-      "company": "Bank of Montreal",
-      "role": "Business Analyst Co-op Intern",
-      "location": "Toronto, ON, Canada",
-      "applicationUrl": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Business-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031168-3",
-      "postedDate": "2026-11-26",
-      "isPostedToday": false
-    },
-    {
-      "id": "job_151532982834",
-      "category": "intern",
-      "company": "Bank of Montreal",
-      "role": "Product Associate Co-op Intern",
-      "location": "Toronto, ON, Canada",
-      "applicationUrl": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Product-Associate--Summer-2027--Co-op-Internship----4-Months_R260031145-2",
       "postedDate": "2026-11-26",
       "isPostedToday": false
     },
