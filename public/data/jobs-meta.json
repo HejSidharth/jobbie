@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2027-01-01T11:28:15-6",
+  "generatedAt": "2027-01-01T13:18:13-6",
   "timezone": "America/Chicago",
   "sourceCounts": {
-    "simplify_summer_2026": 1789,
+    "simplify_summer_2026": 1787,
     "vansh_summer_2026": 4739,
     "simplify_new_grad_2026": 2611,
     "vansh_new_grad_2026": 2452,
-    "jobright_new_grad_2026": 374
+    "jobright_new_grad_2026": 377
   },
-  "activeJobCount": 8973,
-  "todayJobCount": 61,
+  "activeJobCount": 8975,
+  "todayJobCount": 63,
   "parseWarnings": [
     "Dropped row 4e35298a1bd00fcc1d730f160ffa5fcfb9bf10a6c31634f1e7abc77d51e4fa74 from simplify_summer_2026: could not parse posted date \"1mo\".",
     "Dropped row dcb3767390a8fe7f8e00403f713da5f179955678066630382263684a0c2c5d3c from simplify_summer_2026: could not parse posted date \"1mo\".",
@@ -206,6 +206,7 @@
     "Dropped row b7c33e4054a3985099e0f9f08f69e4ecc95a0568253b834e3940fa00cc54feb3 from simplify_summer_2026: could not parse posted date \"1mo\".",
     "Dropped row 620837c42224a09a142ea3eacf563ee0d2a1fdce3c62401b15990633349d6a7c from simplify_summer_2026: could not parse posted date \"1mo\".",
     "Dropped row 40a8f0f1d4275422084b9b6a04bd124cba524af7c6250d07d15d1f2b5dc2a260 from simplify_summer_2026: could not parse posted date \"1mo\".",
+    "Dropped row f52a9f5678d1daebc62c030b9f38a61c421bcab2c9ca1fcfa5642701dcbb85f8 from simplify_summer_2026: could not parse posted date \"1mo\".",
     "Dropped row 0f8a201dcc79a2d5cd2c9a22c66b46d63d8fd34a938b22499211aa6734a353e2 from simplify_summer_2026: could not parse posted date \"1mo\".",
     "Dropped row 90a7b8afbdf78d6c67f4d8792630c9cf3c53c6afd7482511a740ee6166b30225 from simplify_summer_2026: could not parse posted date \"1mo\".",
     "Dropped row 327b2a7f9d74939f804fc3d38ef2275f33265622c1acadbdff8055c86a0394cb from simplify_summer_2026: could not parse posted date \"1mo\".",
@@ -419,7 +420,6 @@
     "Dropped row 92e6062ccd71648d66a15099808573986bef5c45566905c0692265a9c09cdc49 from simplify_summer_2026: could not parse posted date \"1mo\".",
     "Dropped row 726c4d9efdb33c610984d2c62a3e45fe6df424373a3517bda2d1794768cfca55 from simplify_summer_2026: could not parse posted date \"1mo\".",
     "Dropped row dd5df2516c81267c35b28ac9312a6393026514dbd6faca7237355222ba094e7e from simplify_summer_2026: could not parse posted date \"1mo\".",
-    "Dropped row cf1765dd720b13fffca485f60b35e061709d2eb1c74b08b2bf598a0f115beca7 from simplify_summer_2026: could not parse posted date \"1mo\".",
     "Dropped row a8e63dbfe452186ed6d82180099666e68590bbde6c631577a481e0bf9b464013 from simplify_summer_2026: could not parse posted date \"1mo\".",
     "Dropped row 3ad18145969883cf0cb9a2ff20b0a7209f6ad62777fe80f5f1755f8305f11fb1 from simplify_summer_2026: could not parse posted date \"1mo\".",
     "Dropped row a93df3da2697b832debbfa71f01a63cf02f19da79fc4f787c2559fdb43cf116c from simplify_summer_2026: could not parse posted date \"1mo\".",
@@ -446,7 +446,7 @@
     "Dropped row f48ec687a7152e98b5cb294dbb83aabd24dbb26cca54004277c419cb5360bd93 from simplify_summer_2026: could not parse posted date \"1mo\".",
     "Dropped row 6cfc51b73f453f32bd6edbbabce989f330627e0b6d71564942491708262852bd from simplify_summer_2026: could not parse posted date \"1mo\".",
     "Dropped row 7dae0972fe2124e4bda459b4655172fe122bad9257071c13904f2b064cc69053 from simplify_summer_2026: could not parse posted date \"1mo\".",
-    "Dropped row 6fcd1d5dd7da18c0ce90bac84e8dadf96c0a5026e070ef00b4481f1eb7fb9c2d from simplify_summer_2026: could not parse posted date \"1mo\".",
+    "Dropped row 233ce23233d2aed65d7bf5ea4b9b3843697ac1953967e86894cd1a74b3fd36a7 from simplify_summer_2026: could not parse posted date \"1mo\".",
     "Dropped row 9b9ea8912d5c08c665771468cb239121343ef1740ec30a9db1a50ebaaa49906c from simplify_summer_2026: could not parse posted date \"1mo\".",
     "Dropped row 24e869c3ee01da6f68d6d2cb56bcf1af1f4a75d426c7c3857698b309499fec00 from simplify_summer_2026: could not parse posted date \"1mo\".",
     "Dropped row f21dc0e291a06883d809131e6a722faed08963b045fe9d8fc759d778a719c604 from simplify_summer_2026: could not parse posted date \"1mo\".",
@@ -523,7 +523,6 @@
     "Dropped row 93f22b5b4de2c8897266183b7410a783db86949e2559707e64ff22739f45b4bc from simplify_summer_2026: could not parse posted date \"1mo\".",
     "Dropped row 4b0e093a99b2541751d70f295739a97253edc59999f21fc3b34158a67c0ea385 from simplify_summer_2026: could not parse posted date \"1mo\".",
     "Dropped row 4bee1ed7b5ee1baeda1962f16630a34f86f3318869e7f7e343fc859a5b7e2aed from simplify_summer_2026: could not parse posted date \"1mo\".",
-    "Dropped row 49eaa5712ed35dab3265e9533427ccc7ed114fd78fc139ebf75dff7f335a71d4 from simplify_summer_2026: could not parse posted date \"1mo\".",
     "Dropped row fa1994098d2541bc7737d7a9f9198a20daf4140ea7b1e6720adef285414ad768 from vansh_summer_2026: could not parse posted date \"Aug 2022\".",
     "Dropped row cecde5569b970f8fe394d73e27a8c8573c15fbe99c1581aecab0ce8edd1df821 from vansh_summer_2026: could not parse posted date \"Jun 2022\".",
     "Dropped row e791bf80e97ccb882f14455e8d60dcdf31503502df3682cc7de49f7da416f777 from vansh_summer_2026: could not parse posted date \"Feb 2021\".",
