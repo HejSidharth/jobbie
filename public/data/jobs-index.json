@@ -1,9 +1,29 @@
 {
-  "generatedAt": "2027-01-01T02:24:17-6",
+  "generatedAt": "2027-01-01T04:32:10-6",
   "timezone": "America/Chicago",
   "pageSize": 50,
-  "totalJobs": 8961,
+  "totalJobs": 8958,
   "jobs": [
+    {
+      "id": "job_a5c9fa787b0c",
+      "category": "new_grad",
+      "company": "Palantir Technologies",
+      "role": "Software Engineer, New Grad",
+      "location": "New York, NY, United States",
+      "applicationUrl": "https://jobright.ai/jobs/info/6a427c4d6a9c2774b3fa628c",
+      "postedDate": "2027-01-01",
+      "isPostedToday": true
+    },
+    {
+      "id": "job_f4216deff6e1",
+      "category": "new_grad",
+      "company": "Westinghouse Electric Company",
+      "role": "Project Procurement Engineer",
+      "location": "Cranberry Township, PA, United States",
+      "applicationUrl": "https://jobright.ai/jobs/info/6b11d715085aa0770a92fd15",
+      "postedDate": "2027-01-01",
+      "isPostedToday": true
+    },
     {
       "id": "job_b31525c39623",
       "category": "intern",
@@ -302,7 +322,7 @@
       "location": "London, UK",
       "applicationUrl": "https://job-boards.greenhouse.io/bettyjobboard/jobs/5341484007",
       "postedDate": "2026-12-31",
-      "isPostedToday": true
+      "isPostedToday": false
     },
     {
       "id": "job_ef584d039b26",
@@ -345,12 +365,12 @@
       "isPostedToday": false
     },
     {
-      "id": "job_4817e947d721",
+      "id": "job_bec132f0ff7c",
       "category": "new_grad",
       "company": "Boeing",
       "role": "Software Quality Engineer (Associate, Mid-Level or Senior)",
       "location": "Berkeley, Missouri, United States",
-      "applicationUrl": "https://jobright.ai/jobs/info/6b1a41d1acbb325ef7208887",
+      "applicationUrl": "https://jobright.ai/jobs/info/6b1a2d864d6c2f815f48b081",
       "postedDate": "2026-12-31",
       "isPostedToday": false
     },
@@ -365,12 +385,12 @@
       "isPostedToday": false
     },
     {
-      "id": "job_bec132f0ff7c",
+      "id": "job_4817e947d721",
       "category": "new_grad",
       "company": "Boeing",
       "role": "Software Quality Engineer (Associate, Mid-Level or Senior)",
       "location": "Berkeley, Missouri, United States",
-      "applicationUrl": "https://jobright.ai/jobs/info/6b1a2d864d6c2f815f48b081",
+      "applicationUrl": "https://jobright.ai/jobs/info/6b1a41d1acbb325ef7208887",
       "postedDate": "2026-12-31",
       "isPostedToday": false
     },
@@ -525,22 +545,22 @@
       "isPostedToday": false
     },
     {
-      "id": "job_1bb5205f3a76",
-      "category": "new_grad",
-      "company": "Dev10",
-      "role": "Entry Level Software Developer",
-      "location": "Dallas, TX, United States",
-      "applicationUrl": "https://jobright.ai/jobs/info/6b35423c54de026ba79fac46",
-      "postedDate": "2026-12-31",
-      "isPostedToday": false
-    },
-    {
       "id": "job_d0789bd05389",
       "category": "new_grad",
       "company": "Dev10",
       "role": "Entry Level Software Developer",
       "location": "Chicago, IL, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6b35423e4c09c305ccd91f4a",
+      "postedDate": "2026-12-31",
+      "isPostedToday": false
+    },
+    {
+      "id": "job_1bb5205f3a76",
+      "category": "new_grad",
+      "company": "Dev10",
+      "role": "Entry Level Software Developer",
+      "location": "Dallas, TX, United States",
+      "applicationUrl": "https://jobright.ai/jobs/info/6b35423c54de026ba79fac46",
       "postedDate": "2026-12-31",
       "isPostedToday": false
     },
@@ -835,12 +855,12 @@
       "isPostedToday": false
     },
     {
-      "id": "job_072a1745c561",
+      "id": "job_57c2d74931f2",
       "category": "new_grad",
       "company": "NCR Atleos",
       "role": "Junior Software Engineer",
       "location": "Dundee, Scotland, United Kingdom",
-      "applicationUrl": "https://jobright.ai/jobs/info/6b1abde5b24cbc6d68329cb6",
+      "applicationUrl": "https://jobright.ai/jobs/info/6afacf9a08edce8b5f75aea6",
       "postedDate": "2026-12-31",
       "isPostedToday": false
     },
@@ -855,12 +875,12 @@
       "isPostedToday": false
     },
     {
-      "id": "job_57c2d74931f2",
+      "id": "job_072a1745c561",
       "category": "new_grad",
       "company": "NCR Atleos",
       "role": "Junior Software Engineer",
       "location": "Dundee, Scotland, United Kingdom",
-      "applicationUrl": "https://jobright.ai/jobs/info/6afacf9a08edce8b5f75aea6",
+      "applicationUrl": "https://jobright.ai/jobs/info/6b1abde5b24cbc6d68329cb6",
       "postedDate": "2026-12-31",
       "isPostedToday": false
     },
@@ -1115,22 +1135,22 @@
       "isPostedToday": false
     },
     {
-      "id": "job_a67fc7906b4b",
-      "category": "new_grad",
-      "company": "Twitch",
-      "role": "Software Engineer I, Commerce",
-      "location": "Seattle, WA, United States",
-      "applicationUrl": "https://jobright.ai/jobs/info/6afcf23894232f5ac42d3821",
-      "postedDate": "2026-12-31",
-      "isPostedToday": false
-    },
-    {
       "id": "job_700e464c2186",
       "category": "new_grad",
       "company": "Twitch",
       "role": "Software Engineer I, Commerce",
       "location": "San Francisco, CA, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6af4b7519144106c56a20d70",
+      "postedDate": "2026-12-31",
+      "isPostedToday": false
+    },
+    {
+      "id": "job_a67fc7906b4b",
+      "category": "new_grad",
+      "company": "Twitch",
+      "role": "Software Engineer I, Commerce",
+      "location": "Seattle, WA, United States",
+      "applicationUrl": "https://jobright.ai/jobs/info/6afcf23894232f5ac42d3821",
       "postedDate": "2026-12-31",
       "isPostedToday": false
     },
@@ -3425,22 +3445,22 @@
       "isPostedToday": false
     },
     {
-      "id": "job_44c3bdd978ac",
-      "category": "new_grad",
-      "company": "Thales",
-      "role": "2027 Software Engineering Graduate",
-      "location": "Glasgow, Lanarkshire, United Kingdom",
-      "applicationUrl": "https://jobright.ai/jobs/info/6b019572f6ef85c61a50f7c4",
-      "postedDate": "2026-12-29",
-      "isPostedToday": false
-    },
-    {
       "id": "job_b3a15a8a035f",
       "category": "new_grad",
       "company": "Thales",
       "role": "2027 Software Engineering Graduate",
       "location": "Cheadle, Cheshire, United Kingdom",
       "applicationUrl": "https://jobright.ai/jobs/info/6ac314cb0e027c0f3b3a5d73",
+      "postedDate": "2026-12-29",
+      "isPostedToday": false
+    },
+    {
+      "id": "job_44c3bdd978ac",
+      "category": "new_grad",
+      "company": "Thales",
+      "role": "2027 Software Engineering Graduate",
+      "location": "Glasgow, Lanarkshire, United Kingdom",
+      "applicationUrl": "https://jobright.ai/jobs/info/6b019572f6ef85c61a50f7c4",
       "postedDate": "2026-12-29",
       "isPostedToday": false
     },
@@ -4445,22 +4465,12 @@
       "isPostedToday": false
     },
     {
-      "id": "job_b0bf3d746a64",
+      "id": "job_41016f5905c9",
       "category": "intern",
       "company": "Gallo",
       "role": "Geospatial Data Science Intern",
       "location": "Modesto, CA",
-      "applicationUrl": "https://careers.gallo.com/job/Modesto-Geospatial-Data-Science-Internship-2027-CA-95354/1426872900?ats=successfactors",
-      "postedDate": "2026-12-28",
-      "isPostedToday": false
-    },
-    {
-      "id": "job_f393cac499a9",
-      "category": "intern",
-      "company": "Gallo",
-      "role": "Geospatial Data Science Intern",
-      "location": "Modesto, CA",
-      "applicationUrl": "https://go.vansh.nyc/2bE?s=y",
+      "applicationUrl": "",
       "postedDate": "2026-12-28",
       "isPostedToday": false
     },
@@ -5965,22 +5975,22 @@
       "isPostedToday": false
     },
     {
-      "id": "job_c52c64de5e51",
-      "category": "new_grad",
-      "company": "Infineon Technologies",
-      "role": "Graduate- Senior Engineer Digital Design",
-      "location": "San Jose, CA, United States",
-      "applicationUrl": "https://jobright.ai/jobs/info/6af78af1d0eefb7d11b8d97a",
-      "postedDate": "2026-12-27",
-      "isPostedToday": false
-    },
-    {
       "id": "job_991cd19d83cc",
       "category": "new_grad",
       "company": "Infineon Technologies",
       "role": "Graduate- Senior Engineer Digital Design",
       "location": "San Jose, CA, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6af78aefe3d8d612bf4248ba",
+      "postedDate": "2026-12-27",
+      "isPostedToday": false
+    },
+    {
+      "id": "job_c52c64de5e51",
+      "category": "new_grad",
+      "company": "Infineon Technologies",
+      "role": "Graduate- Senior Engineer Digital Design",
+      "location": "San Jose, CA, United States",
+      "applicationUrl": "https://jobright.ai/jobs/info/6af78af1d0eefb7d11b8d97a",
       "postedDate": "2026-12-27",
       "isPostedToday": false
     },
@@ -6055,22 +6065,22 @@
       "isPostedToday": false
     },
     {
-      "id": "job_6adba0dec3e2",
+      "id": "job_e0e69b3f7bf9",
       "category": "new_grad",
       "company": "Lockheed Martin",
       "role": "Software Engineer",
       "location": "Littleton, CO, United States",
-      "applicationUrl": "https://jobright.ai/jobs/info/6b0f76645f38f8f66eaa1079",
+      "applicationUrl": "https://jobright.ai/jobs/info/6b0f764aa4a88ed18814c8c2",
       "postedDate": "2026-12-27",
       "isPostedToday": false
     },
     {
-      "id": "job_90d586bacc21",
+      "id": "job_3efede6778ec",
       "category": "new_grad",
       "company": "Lockheed Martin",
       "role": "Software Engineer - E2",
       "location": "Fort Worth, TX, United States",
-      "applicationUrl": "https://jobright.ai/jobs/info/6abbf7653217d1d13329c30c",
+      "applicationUrl": "https://jobright.ai/jobs/info/6ae0dc6d67c31ab34899ded3",
       "postedDate": "2026-12-27",
       "isPostedToday": false
     },
@@ -6232,7 +6242,7 @@
       "location": "New York, NY, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6a5529bd2084cd792b4768ea",
       "postedDate": "2026-12-27",
-      "isPostedToday": false
+      "isPostedToday": true
     },
     {
       "id": "job_d3b5a5d242b5",
@@ -6242,7 +6252,7 @@
       "location": "Palo Alto, CA, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6a4cb2ef35e45603c4bb1b4c",
       "postedDate": "2026-12-27",
-      "isPostedToday": false
+      "isPostedToday": true
     },
     {
       "id": "job_88c5be1a0dbd",
@@ -7982,7 +7992,7 @@
       "location": "Denver, CO, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6a427c566faf756060966e30",
       "postedDate": "2026-12-26",
-      "isPostedToday": false
+      "isPostedToday": true
     },
     {
       "id": "job_94f04b0fdce3",
@@ -7992,7 +8002,7 @@
       "location": "New York, NY, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6a427c5aa5e15b1068379168",
       "postedDate": "2026-12-26",
-      "isPostedToday": false
+      "isPostedToday": true
     },
     {
       "id": "job_ba3ecdcc88c2",
@@ -8002,7 +8012,7 @@
       "location": "Washington, D.C., United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6a57938ea791c6211befedb5",
       "postedDate": "2026-12-26",
-      "isPostedToday": false
+      "isPostedToday": true
     },
     {
       "id": "job_b3e0c3c9de42",
@@ -8012,17 +8022,7 @@
       "location": "Seattle, WA, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6a55b6b1ef22935f2e3f5e86",
       "postedDate": "2026-12-26",
-      "isPostedToday": false
-    },
-    {
-      "id": "job_9980b7aad404",
-      "category": "new_grad",
-      "company": "Palantir Technologies",
-      "role": "Software Engineer, New Grad - Production Infrastructure",
-      "location": "Washington, D.C., United States",
-      "applicationUrl": "https://jobright.ai/jobs/info/6a5528b4268af95237be9ae7",
-      "postedDate": "2026-12-26",
-      "isPostedToday": false
+      "isPostedToday": true
     },
     {
       "id": "job_bba272b2db56",
@@ -8032,7 +8032,17 @@
       "location": "New York, NY, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6a4298466c326942b4e835ad",
       "postedDate": "2026-12-26",
-      "isPostedToday": false
+      "isPostedToday": true
+    },
+    {
+      "id": "job_9980b7aad404",
+      "category": "new_grad",
+      "company": "Palantir Technologies",
+      "role": "Software Engineer, New Grad - Production Infrastructure",
+      "location": "Washington, D.C., United States",
+      "applicationUrl": "https://jobright.ai/jobs/info/6a5528b4268af95237be9ae7",
+      "postedDate": "2026-12-26",
+      "isPostedToday": true
     },
     {
       "id": "job_04592886233e",
@@ -8155,22 +8165,22 @@
       "isPostedToday": false
     },
     {
-      "id": "job_50df79c8dad0",
-      "category": "new_grad",
-      "company": "Rhoback",
-      "role": "Associate Frontend Developer, UI/UX",
-      "location": "Charlottesville, VA, United States",
-      "applicationUrl": "https://jobright.ai/jobs/info/6b1263f859467c9f3c09ac8b",
-      "postedDate": "2026-12-26",
-      "isPostedToday": false
-    },
-    {
       "id": "job_50c923cf4e34",
       "category": "new_grad",
       "company": "Rhoback",
       "role": "Associate Frontend Developer, UI/UX",
       "location": "Charlottesville, VA, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6b126c6e16fb26a9adf31031",
+      "postedDate": "2026-12-26",
+      "isPostedToday": false
+    },
+    {
+      "id": "job_50df79c8dad0",
+      "category": "new_grad",
+      "company": "Rhoback",
+      "role": "Associate Frontend Developer, UI/UX",
+      "location": "Charlottesville, VA, United States",
+      "applicationUrl": "https://jobright.ai/jobs/info/6b1263f859467c9f3c09ac8b",
       "postedDate": "2026-12-26",
       "isPostedToday": false
     },
@@ -8495,22 +8505,22 @@
       "isPostedToday": false
     },
     {
-      "id": "job_b2eafbde5476",
-      "category": "new_grad",
-      "company": "Twitch",
-      "role": "Software Engineer I - Engagement Growth",
-      "location": "San Francisco, CA, United States",
-      "applicationUrl": "https://jobright.ai/jobs/info/6adf8a569a8c91d5c35866b2",
-      "postedDate": "2026-12-26",
-      "isPostedToday": false
-    },
-    {
       "id": "job_e7807abdddb2",
       "category": "new_grad",
       "company": "Twitch",
       "role": "Software Engineer I - Engagement Growth",
       "location": "Seattle, WA, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6ad92836950ef68d5184eb4f",
+      "postedDate": "2026-12-26",
+      "isPostedToday": false
+    },
+    {
+      "id": "job_b2eafbde5476",
+      "category": "new_grad",
+      "company": "Twitch",
+      "role": "Software Engineer I - Engagement Growth",
+      "location": "San Francisco, CA, United States",
+      "applicationUrl": "https://jobright.ai/jobs/info/6adf8a569a8c91d5c35866b2",
       "postedDate": "2026-12-26",
       "isPostedToday": false
     },
@@ -9115,32 +9125,12 @@
       "isPostedToday": false
     },
     {
-      "id": "job_487882efa1a6",
-      "category": "new_grad",
-      "company": "California State University San Marcos",
-      "role": "Software Developer I, Instructional and Information Technology Services",
-      "location": "San Marcos, CA, United States",
-      "applicationUrl": "https://jobright.ai/jobs/info/6a843052d34f700f87fb77ad",
-      "postedDate": "2026-12-25",
-      "isPostedToday": false
-    },
-    {
       "id": "job_e773424cbd9d",
       "category": "new_grad",
       "company": "Citi",
       "role": "Junior Developer",
       "location": "Mississauga, ON, Canada",
       "applicationUrl": "https://jobright.ai/jobs/info/6af6e8d7e3d8d612bf41f209",
-      "postedDate": "2026-12-25",
-      "isPostedToday": false
-    },
-    {
-      "id": "job_1cf3d6cc6f86",
-      "category": "new_grad",
-      "company": "Dawn Foods Global",
-      "role": "Quality Assurance Tech I",
-      "location": "Louisville, KY, United States",
-      "applicationUrl": "https://jobright.ai/jobs/info/6af85e764ddfc50167b97324",
       "postedDate": "2026-12-25",
       "isPostedToday": false
     },
@@ -9331,16 +9321,6 @@
       "role": "Software Development Engineer Intern",
       "location": "Binghamton, NY",
       "applicationUrl": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936414429_1&requisitionId=9200936414429_1",
-      "postedDate": "2026-12-25",
-      "isPostedToday": false
-    },
-    {
-      "id": "job_88128687cead",
-      "category": "new_grad",
-      "company": "Infosys",
-      "role": "Specialist Programmer",
-      "location": "South Brunswick, NJ, United States",
-      "applicationUrl": "https://jobright.ai/jobs/info/6b2e977f2b2cc6cccfe74481",
       "postedDate": "2026-12-25",
       "isPostedToday": false
     },
@@ -9742,7 +9722,7 @@
       "location": "Palo Alto, CA, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6a427c50a5e15b1068379165",
       "postedDate": "2026-12-25",
-      "isPostedToday": false
+      "isPostedToday": true
     },
     {
       "id": "job_e5bf930348a8",
@@ -9801,16 +9781,6 @@
       "role": "Software Engineer I",
       "location": "Long Beach, CA, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6b11f8c8d9699dd7c0d90ff9",
-      "postedDate": "2026-12-25",
-      "isPostedToday": false
-    },
-    {
-      "id": "job_8982d97697e6",
-      "category": "new_grad",
-      "company": "Rubrik",
-      "role": "Software Engineer - Virtual Platform",
-      "location": "Palo Alto, CA, United States",
-      "applicationUrl": "https://jobright.ai/jobs/info/6af4f2bb1b2c5dcbbcd65be4",
       "postedDate": "2026-12-25",
       "isPostedToday": false
     },
@@ -10251,16 +10221,6 @@
       "role": "Software Engineer, Skill Level 0 or 1",
       "location": "Annapolis Junction, MD, United States",
       "applicationUrl": "https://jobright.ai/jobs/info/6af73a058242286400642e24",
-      "postedDate": "2026-12-25",
-      "isPostedToday": false
-    },
-    {
-      "id": "job_22ea38d13159",
-      "category": "new_grad",
-      "company": "Yardi",
-      "role": "Associate Quality Assurance Engineer",
-      "location": "Cleveland, OH, United States",
-      "applicationUrl": "https://jobright.ai/jobs/info/6ad90717e4b94611ab851eab",
       "postedDate": "2026-12-25",
       "isPostedToday": false
     },
@@ -19091,6 +19051,16 @@
       "role": "Test Engineering Software Development Intern",
       "location": "United States",
       "applicationUrl": "https://go.vansh.nyc/28o?s=y",
+      "postedDate": "2026-12-15",
+      "isPostedToday": false
+    },
+    {
+      "id": "job_a3cdb97a8347",
+      "category": "new_grad",
+      "company": "NetJets",
+      "role": "Software Engineer New Grad",
+      "location": "Columbus, OH",
+      "applicationUrl": "https://netjets.jobs.hr.cloud.sap/job/Columbus-New-Grad-Software-Engineer-Interview-Day-OH-43219/1386337600?ats=successfactors",
       "postedDate": "2026-12-15",
       "isPostedToday": false
     },
@@ -32155,12 +32125,12 @@
       "isPostedToday": false
     },
     {
-      "id": "job_8670cbfc8a95",
+      "id": "job_286fb2712170",
       "category": "intern",
       "company": "Robinhood",
       "role": "Software Engineering Intern, iOS",
       "location": "Menlo Park, CA",
-      "applicationUrl": "https://go.vansh.nyc/1Np?s=y",
+      "applicationUrl": "",
       "postedDate": "2026-12-01",
       "isPostedToday": false
     },
